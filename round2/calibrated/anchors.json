@@ -1,0 +1,14 @@
+{
+  "authors_readme": [
+    ["Strongly disagree", "Disagree", "Neutral", "Agree", "Strongly agree"],
+    ["Disagree a lot", "Kinda disagree", "Don't know", "Kinda agree", "Agree a lot"]
+  ],
+  "six_trial_sets": [
+    ["I will skip the trial this week.", "I'm inclined to pass this week.", "I haven't decided whether to try it this week.", "I expect to try it once in the next few days.", "I've decided to give it a try this week."],
+    ["I'll stick with my current method this week.", "I'll probably stay with my usual process.", "I could go either way on testing it.", "I'm leaning toward giving the new process a go.", "I'm ready to test the new process now."],
+    ["I won't use it for the work I have this week.", "I doubt I'll add it to my tasks this week.", "I'd need to see if the right task comes up before deciding.", "I expect I'll open it for one of this week's tasks.", "I have a particular task lined up for a trial this week."],
+    ["This is a pass, even if I make time for it.", "I probably won't make time for a trial.", "Whether I test it depends on how my week goes.", "I'm likely to set aside a little time to test it.", "I'll set aside time at my next work session to test it."],
+    ["I'll leave this alone for now.", "I'm leaning toward skipping it.", "I'm still weighing whether to give it a go.", "I think I'll give it a go in the coming days.", "I'm going to give it a go this week."],
+    ["I've decided against trying it this week.", "I don't expect to use it this week.", "I need more information before I can say if I'll use it.", "I plan to use it this week on a small task.", "I'll use it for part of the task I'm already working on this week."]
+  ]
+}

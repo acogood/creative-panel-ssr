@@ -1,0 +1,122 @@
+id,split,run,concept,profile,intent,label
+A001,tune,1,gap,p07,I would not try Jenni this week because my supervisor has not clarified whether AI use is allowed.,no
+A002,test,2,outline,p10,I would not try it this week while my supervisor’s AI guidance is unclear.,no
+A003,tune,2,corrections,p14,I would not try it this week because I am not using AI for this chapter.,no
+A004,test,1,citation,p06,I’m unsure whether I’d try it this week because my supervisor hasn’t clarified what AI use is allowed.,unsure
+A005,tune,1,corrections,p23,I’m unsure whether I’d try it this week because I need to know the passage is a non-sensitive excerpt.,unsure
+A006,tune,2,citation,p20,I would try it this week with public sources.,yes
+A008,tune,1,citation,p20,I’m unsure whether I’d try it this week; I’d consider it for public sources.,unsure
+A010,test,2,terminology,p21,I would not try Jenni this week.,no
+A011,test,1,generic,p15,I’m unsure whether I’d try it this week.,unsure
+A012,test,2,synthesis,p11,I’m unsure whether I’d try it this week because I’m focused on finishing my chapter and outlining a manuscript.,unsure
+A013,tune,2,outline,p23,I would try it this week using only a non-sensitive excerpt.,yes
+A014,test,1,discussion,p08,"I’m unsure whether I’d try it this week because I’m drafting Results, not Discussion.",unsure
+A015,tune,1,retrieval,p20,"I would try it this week using public sources, if I have a relevant set of PDFs saved.",unsure
+A016,tune,1,gap,p18,I would try it this week if it fits into my one writing evening.,unsure
+A017,tune,2,terminology,p18,I would try it this week on a sentence in my chapter.,yes
+A019,test,1,article,p10,I wouldn’t try Jenni this week.,no
+A021,tune,1,retrieval,p14,I would not try it this week while I’m avoiding AI for this chapter.,no
+A022,tune,2,gap,p09,I’m unsure whether I’d try it this week; I’m revising my analysis chapter and have only two writing afternoons.,unsure
+A023,test,2,gap,p06,I would not try it this week because I am not using AI on this chapter until my supervisor clarifies what is allowed.,no
+A024,tune,2,synthesis,p02,I would try this workflow this week if I can use public papers.,unsure
+A025,tune,1,citation,p16,I would try it this week if I can use it with public sources.,unsure
+A026,tune,1,article,p16,"I’m unsure whether I’d try it this week because I’m revising the chapter, but I might use it with public sources or a non-sensitive excerpt.",unsure
+A027,test,1,synthesis,p21,I would not try it this week because I’m declining AI help with this chapter for now.,no
+A028,tune,2,article,p18,I would try it this week if my one writing evening leaves time after I finish the chapter.,unsure
+A029,test,1,generic,p06,I would not try it this week because I do not know what AI use my supervisor allows.,no
+A030,tune,2,retrieval,p24,I would not try it this week because I avoid using AI on my dissertation while my supervisor’s rules are unclear.,no
+A031,test,1,article,p03,I would not try it this week because I would wait until I know what AI use is allowed.,no
+A032,test,2,article,p03,I would not try this workflow this week because I would decline AI help until I know what use is allowed.,no
+A033,tune,1,discussion,p02,I’m unsure whether I’d try it this week because I only use AI with public sources or non-sensitive excerpts.,unsure
+A034,tune,1,terminology,p02,I’m unsure whether I’d try it this week because I have only one evening to write.,unsure
+A035,tune,1,generic,p16,I might try it this week with public sources or a non-sensitive excerpt.,unsure
+A037,test,1,citation,p22,I would try it this week while revising my chapter.,yes
+A040,test,1,retrieval,p19,I might try it this week if one of my two writing afternoons leaves time.,unsure
+A041,test,1,synthesis,p01,I would try this workflow this week while drafting my comparison section.,yes
+A042,tune,1,outline,p16,I might try it this week using only a non-sensitive excerpt.,unsure
+A043,test,2,outline,p01,I would try it this week during my two hours between teaching days.,yes
+A044,tune,2,retrieval,p12,I’m unsure whether I’d try it this week because I’d need to check that the PDFs are public or safe to share.,unsure
+A045,tune,1,generic,p18,I’m unsure whether I’d try it this week because I have only one evening to write after my shift.,unsure
+A046,test,1,outline,p01,I would try this workflow this week during my two hours between teaching days.,yes
+A047,test,1,synthesis,p03,I would not try it this week because I’m waiting to learn what AI use my supervisor allows.,no
+A048,test,1,discussion,p13,I’m unsure whether I’d try Jenni this week.,unsure
+A049,test,1,corrections,p13,I might try this workflow this week if I can use a public or non-sensitive excerpt.,unsure
+A050,test,2,generic,p11,I’m unsure whether I’d try it this week because my writing time is limited to a weekend block and one weekday morning.,unsure
+A051,test,1,discussion,p03,I would not try this workflow this week.,no
+A052,tune,2,citation,p24,"I’m unsure about trying it this week because my supervisor hasn’t clarified what AI use is allowed, and I avoid using AI on my dissertation.",unsure
+A055,test,1,terminology,p22,I would try this workflow this week while revising my chapter.,yes
+A056,tune,1,outline,p23,I’m unsure whether I’d try it this week because I’m finishing the chapter and limit AI to public or non-sensitive material.,unsure
+A057,tune,1,gap,p23,I might try it this week if I can use public sources or non-sensitive excerpts.,unsure
+A058,tune,2,corrections,p16,I’m unsure whether I’d try it this week because I’d need to know I can use it with a non-sensitive excerpt.,unsure
+A060,test,2,gap,p21,I would not try Jenni this week because I would decline AI help with this chapter for now.,no
+A061,test,1,terminology,p03,I would not try it this week until I know what AI use is allowed.,no
+A062,test,2,retrieval,p04,I’d try it this week if I can fit it into a short session before my commute.,unsure
+A064,test,1,corrections,p22,I would try this workflow this week.,yes
+A066,test,2,citation,p01,I would try this workflow this week if my source is already in my library.,unsure
+A069,test,1,retrieval,p21,I would not try it this week because I would decline AI help with this chapter for now.,no
+A070,test,1,gap,p13,I would try it this week using public sources.,yes
+A071,test,2,article,p01,I’m unsure whether I’d try it this week because I’m focused on comparing test conditions in my chapter section.,unsure
+A072,test,1,corrections,p03,I wouldn’t try it this week until I know what AI use my supervisor allows.,no
+A073,tune,2,article,p17,I would not try it this week while I’m not using AI for this chapter.,no
+A075,tune,2,synthesis,p12,I’m unsure whether I’d try it this week because I’m finishing my chapter and outlining a manuscript.,unsure
+A076,test,2,synthesis,p03,I would not try it this week because I need to know what AI use my supervisor allows first.,no
+A077,tune,1,discussion,p23,I’m unsure whether I’d try it this week because I don’t know what Jenni would ask me to share.,unsure
+A078,test,2,generic,p22,I’m unsure whether I’d try it this week because I already have a way to compare scores and track annotations.,unsure
+A081,test,1,terminology,p13,I might try it this week using a non-sensitive excerpt.,unsure
+A082,test,2,generic,p19,I’m unsure whether I’d try it this week because I don’t know what it can do for revising close readings.,unsure
+A083,test,2,retrieval,p21,I would not try it this week because I am declining AI help with this chapter for now.,no
+A084,test,1,retrieval,p08,I would try it this week if I need to track down a method while drafting.,unsure
+A085,tune,1,generic,p05,I might try it this week with a non-sensitive excerpt during a short writing session.,unsure
+A086,test,2,corrections,p22,I would try this workflow this week on a passage from my chapter.,yes
+A087,tune,2,outline,p16,I’m unsure whether I’d try it this week because I’d need to know what text I can safely share with Jenni.,unsure
+A088,tune,2,discussion,p16,I’m unsure whether I’d try it this week because I need to know what text I’d be sharing with Jenni.,unsure
+A089,test,1,gap,p04,I would try it this week to help narrow my search question while revising my chapter.,yes
+A090,tune,1,corrections,p16,I’m unsure whether I’d try it this week because I’d need to know the passage is okay to share.,unsure
+A092,test,2,discussion,p22,"I would try this workflow this week, using it to shape one sentence after checking the marked scores and editions I’m comparing.",yes
+A093,tune,2,synthesis,p16,I’m unsure whether I’d try it this week while revising from feedback.,unsure
+A094,test,2,citation,p15,I’m unsure whether I’d try it this week because I already track where each claim comes from in my notes.,unsure
+A095,tune,2,generic,p24,I wouldn’t try it this week because I avoid AI on my dissertation until my supervisor clarifies what’s allowed.,no
+A098,test,1,gap,p08,I’m unsure whether I’d try it this week because my time is limited to two afternoons between meetings.,unsure
+A099,test,2,terminology,p19,I would try this workflow this week while revising my close readings.,yes
+A100,test,1,outline,p19,I would try this workflow on one chapter draft this week.,yes
+A101,tune,1,synthesis,p02,I would try it this week if I can use it with public research papers.,unsure
+A102,test,2,corrections,p01,I would try it this week if it can help with my chapter section.,unsure
+A105,tune,1,article,p24,I would not try this workflow this week because I avoid using AI on my dissertation while my supervisor’s policy is unclear.,no
+A106,tune,2,generic,p05,I’m unsure whether I’d try it this week because I’m finishing a chapter in short sessions before my commute.,unsure
+A107,test,1,outline,p10,I wouldn’t try it this week because I’m not using AI on my chapter while my supervisor’s rules are unclear.,no
+A109,test,2,terminology,p08,I would try this workflow on a results sentence this week.,yes
+A111,tune,2,citation,p16,I’m unsure whether I’d try it this week because I’m focused on revising my argument and structure from my adviser’s comments.,unsure
+A112,tune,1,discussion,p20,"I might try it this week, but I’m unsure whether I can use it with my interview material.",unsure
+A113,tune,2,discussion,p24,I would not try Jenni this week because I avoid using AI on my dissertation until my supervisor clarifies what is allowed.,no
+A114,test,1,generic,p01,I’m unsure whether I’d try it this week because the pitch doesn’t say what the workflow does.,unsure
+A115,test,2,discussion,p11,I would try this workflow this week while finishing my chapter.,yes
+A116,test,2,corrections,p08,I might try this workflow this week if I get a revision request.,unsure
+A117,test,2,gap,p04,I’m unsure whether I’d try Jenni this week because I’m focused on revising from my adviser’s feedback.,unsure
+A118,test,1,article,p21,I wouldn’t try it this week.,no
+A120,test,1,citation,p19,I’m unsure whether I’d try it this week because my two writing afternoons are focused on revising close readings.,unsure
+B001,tune,2,citation,p12,I would try it this week while finishing my chapter.,yes
+B002,tune,1,corrections,p18,I would try this workflow this week if I have time during my one writing evening.,unsure
+B003,tune,1,outline,p18,I would try it this week if I have time during my one writing evening.,unsure
+B004,tune,2,synthesis,p20,I would try this workflow this week with public sources.,yes
+B005,tune,2,gap,p18,I would try this workflow this week if it helps me narrow a search question for my chapter.,unsure
+B006,tune,1,citation,p09,I would try it this week if the paper is already in my library.,unsure
+B007,tune,1,terminology,p23,I would try this workflow this week with a public or non-sensitive excerpt.,yes
+B008,tune,2,discussion,p23,I would try this workflow this week using only a public source or non-sensitive excerpt.,yes
+B009,tune,2,citation,p02,I would try it this week if my sources are public papers.,unsure
+B010,tune,1,gap,p02,"I would try it this week using public papers, if I have time after my shift.",unsure
+B011,tune,2,citation,p09,I would try it this week if the paper is already in my library and I can keep private data out.,unsure
+B012,tune,2,discussion,p12,I would try this workflow this week using only a non-sensitive excerpt.,yes
+B013,tune,2,retrieval,p23,I would try it this week using public sources or non-sensitive excerpts.,yes
+B014,tune,2,generic,p23,I would try it this week with public sources or a non-sensitive excerpt.,yes
+B015,tune,1,retrieval,p24,I would not try it this week because I avoid using AI on my dissertation until my supervisor clarifies what is allowed.,no
+B016,tune,1,corrections,p14,I would not try it this week because my supervisor has not clarified whether AI use is allowed.,no
+B017,tune,1,discussion,p24,I would not try Jenni on my dissertation this week because my supervisor has not clarified what AI use is allowed.,no
+B018,tune,2,discussion,p17,I would not try it this week because I’m not using AI for this chapter.,no
+B019,tune,1,terminology,p07,I would not try it this week because I am not using AI to revise this chapter.,no
+B020,tune,2,article,p14,I would not try it this week while I’m unsure whether my supervisor allows AI for this chapter.,no
+B021,tune,2,discussion,p05,I’m unsure whether I’d try Jenni this week because I only use AI with public sources or non-sensitive excerpts.,unsure
+B022,tune,1,citation,p24,I’m unsure whether I’d try it this week because I avoid AI on my dissertation.,unsure
+B023,tune,1,article,p23,"I might try it this week, but I’m unsure.",unsure
+B024,tune,1,citation,p02,I’m unsure whether I’d try it this week because I only have one evening to write.,unsure
+B025,tune,2,article,p09,I’m unsure whether I’d try it this week because I’m revising the chapter from feedback and have only two writing afternoons.,unsure
+B026,tune,1,retrieval,p02,I’m unsure whether I’d try it this week; I have one evening to work on my chapter.,unsure

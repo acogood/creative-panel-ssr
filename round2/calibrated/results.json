@@ -1,0 +1,863 @@
+{
+  "chosen_on_tune": "multilingual-minilm/six_trial_sets",
+  "baseline": "multilingual-minilm/q6-set-4",
+  "annotation_sha256": "f5ebeead2ea7188f416f326a1c6934f9486879289504e81602e1a930bd550b46",
+  "label_counts": {
+    "tune": {
+      "no": 14,
+      "unsure": 43,
+      "yes": 10
+    },
+    "test": {
+      "no": 18,
+      "unsure": 22,
+      "yes": 14
+    }
+  },
+  "label_order": [
+    "no",
+    "unsure",
+    "yes"
+  ],
+  "configs": {
+    "minilm/q6-set-4": {
+      "thresholds": [
+        3.914100638542473,
+        4.466631495200424
+      ],
+      "tune": {
+        "means": {
+          "no": 3.4530316550545566,
+          "unsure": 3.790466464687573,
+          "yes": 3.4028068067320905
+        },
+        "no_vs_unsure_auc": 0.7209302325581395,
+        "unsure_vs_yes_auc": 0.3186046511627907,
+        "mean_adjacent_auc": 0.5197674418604651,
+        "balanced_accuracy": 0.464562569213732,
+        "confusion": [
+          [
+            13,
+            1,
+            0
+          ],
+          [
+            22,
+            20,
+            1
+          ],
+          [
+            9,
+            1,
+            0
+          ]
+        ]
+      },
+      "test": {
+        "means": {
+          "no": 3.2550496301319125,
+          "unsure": 3.481860614603856,
+          "yes": 2.8965728012096617
+        },
+        "no_vs_unsure_auc": 0.6237373737373737,
+        "unsure_vs_yes_auc": 0.24675324675324675,
+        "mean_adjacent_auc": 0.4352453102453102,
+        "balanced_accuracy": 0.3787878787878788,
+        "confusion": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            19,
+            3,
+            0
+          ],
+          [
+            13,
+            1,
+            0
+          ]
+        ]
+      },
+      "replay": {
+        "runs": [
+          {
+            "means": {
+              "synthesis": 3.552125534256547,
+              "article": 3.660808851129501,
+              "terminology": 3.5232032507791384,
+              "corrections": 3.5810216569172604,
+              "retrieval": 3.5715784322607265,
+              "outline": 3.5168668089120323,
+              "gap": 3.466354591238541,
+              "discussion": 3.4547583150009546,
+              "citation": 3.667619108676193,
+              "generic": 3.516300777936373
+            },
+            "rank": [
+              "article",
+              "corrections",
+              "retrieval",
+              "synthesis",
+              "terminology",
+              "outline",
+              "gap",
+              "discussion"
+            ],
+            "top_three_rate": {
+              "synthesis": 0.40425,
+              "article": 0.7905,
+              "terminology": 0.30225,
+              "corrections": 0.515,
+              "retrieval": 0.4465,
+              "outline": 0.256,
+              "gap": 0.12525,
+              "discussion": 0.16025
+            }
+          },
+          {
+            "means": {
+              "synthesis": 3.584682065919818,
+              "article": 3.5862924153183906,
+              "terminology": 3.3527994339427734,
+              "corrections": 3.6937273942279707,
+              "retrieval": 3.6009504399239156,
+              "outline": 3.635822270163015,
+              "gap": 3.5477135941682305,
+              "discussion": 3.1854514962784237,
+              "citation": 3.7548159001281043,
+              "generic": 3.7052912746145914
+            },
+            "rank": [
+              "corrections",
+              "outline",
+              "retrieval",
+              "article",
+              "synthesis",
+              "gap",
+              "terminology",
+              "discussion"
+            ],
+            "top_three_rate": {
+              "synthesis": 0.3985,
+              "article": 0.44125,
+              "terminology": 0.0055,
+              "corrections": 0.83125,
+              "retrieval": 0.47075,
+              "outline": 0.62075,
+              "gap": 0.23,
+              "discussion": 0.002
+            }
+          }
+        ],
+        "shared_top_three": [
+          "corrections",
+          "retrieval"
+        ],
+        "mean_shared_top_three_in_draws": 1.38725,
+        "identical_top_three_draw_rate": 0.02375,
+        "spearman": 0.6190476190476191
+      }
+    },
+    "minilm/authors_readme": {
+      "thresholds": [
+        3.104389528254257,
+        3.3078075468925663
+      ],
+      "tune": {
+        "means": {
+          "no": 2.7859164377354935,
+          "unsure": 3.053277537261469,
+          "yes": 3.2752347092922776
+        },
+        "no_vs_unsure_auc": 0.7225913621262459,
+        "unsure_vs_yes_auc": 0.6930232558139535,
+        "mean_adjacent_auc": 0.7078073089700997,
+        "balanced_accuracy": 0.6335548172757475,
+        "confusion": [
+          [
+            13,
+            0,
+            1
+          ],
+          [
+            20,
+            16,
+            7
+          ],
+          [
+            3,
+            1,
+            6
+          ]
+        ]
+      },
+      "test": {
+        "means": {
+          "no": 2.9102293036122,
+          "unsure": 3.2784932749368965,
+          "yes": 3.524382038743439
+        },
+        "no_vs_unsure_auc": 0.7676767676767676,
+        "unsure_vs_yes_auc": 0.6785714285714286,
+        "mean_adjacent_auc": 0.7231240981240981,
+        "balanced_accuracy": 0.6238576238576239,
+        "confusion": [
+          [
+            13,
+            2,
+            3
+          ],
+          [
+            6,
+            8,
+            8
+          ],
+          [
+            2,
+            1,
+            11
+          ]
+        ]
+      },
+      "replay": {
+        "runs": [
+          {
+            "means": {
+              "synthesis": 3.0908205014784187,
+              "article": 3.016288305565427,
+              "terminology": 3.1889301707769038,
+              "corrections": 3.125779832427536,
+              "retrieval": 3.14115843442143,
+              "outline": 3.2134180806794674,
+              "gap": 3.116408345104469,
+              "discussion": 3.108128620335327,
+              "citation": 2.993828492359381,
+              "generic": 3.038074145652446
+            },
+            "rank": [
+              "outline",
+              "terminology",
+              "retrieval",
+              "corrections",
+              "gap",
+              "discussion",
+              "synthesis",
+              "article"
+            ],
+            "top_three_rate": {
+              "synthesis": 0.12825,
+              "article": 0.02275,
+              "terminology": 0.727,
+              "corrections": 0.301,
+              "retrieval": 0.399,
+              "outline": 0.878,
+              "gap": 0.258,
+              "discussion": 0.286
+            }
+          },
+          {
+            "means": {
+              "synthesis": 3.1293415943985634,
+              "article": 3.1234908010168003,
+              "terminology": 3.1109510183921536,
+              "corrections": 3.108447681218066,
+              "retrieval": 3.1164839922661884,
+              "outline": 3.034940772638989,
+              "gap": 3.0278444576995005,
+              "discussion": 3.195663304178834,
+              "citation": 2.943482151341483,
+              "generic": 2.9384680638593927
+            },
+            "rank": [
+              "discussion",
+              "synthesis",
+              "article",
+              "retrieval",
+              "terminology",
+              "corrections",
+              "outline",
+              "gap"
+            ],
+            "top_three_rate": {
+              "synthesis": 0.50575,
+              "article": 0.45525,
+              "terminology": 0.35925,
+              "corrections": 0.326,
+              "retrieval": 0.4155,
+              "outline": 0.0465,
+              "gap": 0.03825,
+              "discussion": 0.8535
+            }
+          }
+        ],
+        "shared_top_three": [],
+        "mean_shared_top_three_in_draws": 0.95325,
+        "identical_top_three_draw_rate": 0.00075,
+        "spearman": -0.5952380952380953
+      }
+    },
+    "minilm/six_trial_sets": {
+      "thresholds": [
+        3.051458899729359,
+        3.0999829387602604
+      ],
+      "tune": {
+        "means": {
+          "no": 2.9779567682479637,
+          "unsure": 3.1843896088158377,
+          "yes": 3.1382357156231
+        },
+        "no_vs_unsure_auc": 0.9003322259136213,
+        "unsure_vs_yes_auc": 0.3813953488372093,
+        "mean_adjacent_auc": 0.6408637873754153,
+        "balanced_accuracy": 0.5756367663344407,
+        "confusion": [
+          [
+            12,
+            0,
+            2
+          ],
+          [
+            6,
+            3,
+            34
+          ],
+          [
+            2,
+            0,
+            8
+          ]
+        ]
+      },
+      "test": {
+        "means": {
+          "no": 2.914501954382253,
+          "unsure": 3.155862465673438,
+          "yes": 3.3461646192501546
+        },
+        "no_vs_unsure_auc": 0.8838383838383839,
+        "unsure_vs_yes_auc": 0.8506493506493507,
+        "mean_adjacent_auc": 0.8672438672438673,
+        "balanced_accuracy": 0.6599326599326599,
+        "confusion": [
+          [
+            16,
+            0,
+            2
+          ],
+          [
+            6,
+            2,
+            14
+          ],
+          [
+            0,
+            0,
+            14
+          ]
+        ]
+      },
+      "replay": {
+        "runs": [
+          {
+            "means": {
+              "synthesis": 3.139320202858973,
+              "article": 3.0683565186076995,
+              "terminology": 3.149618803198318,
+              "corrections": 3.112280952299914,
+              "retrieval": 3.120141013735161,
+              "outline": 3.171367146123518,
+              "gap": 3.176759884024092,
+              "discussion": 3.09101938546451,
+              "citation": 3.130593415736498,
+              "generic": 3.096625811480425
+            },
+            "rank": [
+              "gap",
+              "outline",
+              "terminology",
+              "synthesis",
+              "retrieval",
+              "corrections",
+              "discussion",
+              "article"
+            ],
+            "top_three_rate": {
+              "synthesis": 0.39375,
+              "article": 0.001,
+              "terminology": 0.557,
+              "corrections": 0.08925,
+              "retrieval": 0.152,
+              "outline": 0.80825,
+              "gap": 0.9375,
+              "discussion": 0.06125
+            }
+          },
+          {
+            "means": {
+              "synthesis": 3.177470657143852,
+              "article": 3.1110366612558917,
+              "terminology": 3.1195203212430984,
+              "corrections": 3.1116447725841665,
+              "retrieval": 3.137075131944076,
+              "outline": 3.095020484874816,
+              "gap": 3.094803110217737,
+              "discussion": 3.1637018424758185,
+              "citation": 3.140047827092925,
+              "generic": 3.1277915224857615
+            },
+            "rank": [
+              "synthesis",
+              "discussion",
+              "retrieval",
+              "terminology",
+              "corrections",
+              "article",
+              "outline",
+              "gap"
+            ],
+            "top_three_rate": {
+              "synthesis": 0.93775,
+              "article": 0.19075,
+              "terminology": 0.27275,
+              "corrections": 0.13625,
+              "retrieval": 0.504,
+              "outline": 0.05125,
+              "gap": 0.06575,
+              "discussion": 0.8415
+            }
+          }
+        ],
+        "shared_top_three": [],
+        "mean_shared_top_three_in_draws": 0.80175,
+        "identical_top_three_draw_rate": 0.00275,
+        "spearman": -0.4047619047619048
+      }
+    },
+    "multilingual-minilm/q6-set-4": {
+      "thresholds": [
+        3.043602602102568,
+        3.4870065096928693
+      ],
+      "tune": {
+        "means": {
+          "no": 2.6310372178519517,
+          "unsure": 3.5052803018569505,
+          "yes": 3.6132972014750364
+        },
+        "no_vs_unsure_auc": 0.9667774086378738,
+        "unsure_vs_yes_auc": 0.5697674418604651,
+        "mean_adjacent_auc": 0.7682724252491695,
+        "balanced_accuracy": 0.7062015503875969,
+        "confusion": [
+          [
+            14,
+            0,
+            0
+          ],
+          [
+            3,
+            18,
+            22
+          ],
+          [
+            1,
+            2,
+            7
+          ]
+        ]
+      },
+      "test": {
+        "means": {
+          "no": 2.6427847865171668,
+          "unsure": 3.4605970119957736,
+          "yes": 3.444892824204771
+        },
+        "no_vs_unsure_auc": 0.9040404040404041,
+        "unsure_vs_yes_auc": 0.43506493506493504,
+        "mean_adjacent_auc": 0.6695526695526696,
+        "balanced_accuracy": 0.5365560365560366,
+        "confusion": [
+          [
+            16,
+            2,
+            0
+          ],
+          [
+            3,
+            8,
+            11
+          ],
+          [
+            1,
+            8,
+            5
+          ]
+        ]
+      },
+      "replay": {
+        "runs": [
+          {
+            "means": {
+              "synthesis": 3.2881526002397243,
+              "article": 3.2816962824473923,
+              "terminology": 3.4029311279581713,
+              "corrections": 3.253081002106413,
+              "retrieval": 3.3862706199935144,
+              "outline": 3.3747630732334413,
+              "gap": 3.2763278272747307,
+              "discussion": 3.1405661545345214,
+              "citation": 3.493954758868112,
+              "generic": 3.2298220774418454
+            },
+            "rank": [
+              "terminology",
+              "retrieval",
+              "outline",
+              "synthesis",
+              "article",
+              "gap",
+              "corrections",
+              "discussion"
+            ],
+            "top_three_rate": {
+              "synthesis": 0.2355,
+              "article": 0.28075,
+              "terminology": 0.72225,
+              "corrections": 0.1355,
+              "retrieval": 0.701,
+              "outline": 0.647,
+              "gap": 0.27175,
+              "discussion": 0.00625
+            }
+          },
+          {
+            "means": {
+              "synthesis": 3.3764932345327283,
+              "article": 3.3345060315270456,
+              "terminology": 3.3150624104682405,
+              "corrections": 3.243579773877549,
+              "retrieval": 3.173696003657996,
+              "outline": 3.3619601471618172,
+              "gap": 3.288530687141966,
+              "discussion": 3.16472613895634,
+              "citation": 3.5015473360083917,
+              "generic": 3.247843212015904
+            },
+            "rank": [
+              "synthesis",
+              "outline",
+              "article",
+              "terminology",
+              "gap",
+              "corrections",
+              "retrieval",
+              "discussion"
+            ],
+            "top_three_rate": {
+              "synthesis": 0.81875,
+              "article": 0.5535,
+              "terminology": 0.43475,
+              "corrections": 0.09525,
+              "retrieval": 0.05,
+              "outline": 0.666,
+              "gap": 0.3615,
+              "discussion": 0.02025
+            }
+          }
+        ],
+        "shared_top_three": [
+          "outline"
+        ],
+        "mean_shared_top_three_in_draws": 1.20775,
+        "identical_top_three_draw_rate": 0.01575,
+        "spearman": 0.4047619047619048
+      }
+    },
+    "multilingual-minilm/authors_readme": {
+      "thresholds": [
+        2.849463937343079,
+        3.5596424791763583
+      ],
+      "tune": {
+        "means": {
+          "no": 2.5078011928269213,
+          "unsure": 3.327377022123033,
+          "yes": 3.9754444936242446
+        },
+        "no_vs_unsure_auc": 0.8737541528239202,
+        "unsure_vs_yes_auc": 0.8069767441860465,
+        "mean_adjacent_auc": 0.8403654485049834,
+        "balanced_accuracy": 0.7591362126245847,
+        "confusion": [
+          [
+            13,
+            1,
+            0
+          ],
+          [
+            11,
+            15,
+            17
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ]
+      },
+      "test": {
+        "means": {
+          "no": 2.6164919190351608,
+          "unsure": 3.2632247707566515,
+          "yes": 4.037450213242598
+        },
+        "no_vs_unsure_auc": 0.7828282828282829,
+        "unsure_vs_yes_auc": 0.8831168831168831,
+        "mean_adjacent_auc": 0.8329725829725829,
+        "balanced_accuracy": 0.6313131313131313,
+        "confusion": [
+          [
+            12,
+            6,
+            0
+          ],
+          [
+            8,
+            5,
+            9
+          ],
+          [
+            0,
+            0,
+            14
+          ]
+        ]
+      },
+      "replay": {
+        "runs": [
+          {
+            "means": {
+              "synthesis": 3.222059297256892,
+              "article": 2.9574333757926885,
+              "terminology": 3.3808259812805583,
+              "corrections": 3.133631232275699,
+              "retrieval": 3.10731004292874,
+              "outline": 3.2621743487402104,
+              "gap": 3.193756778318673,
+              "discussion": 2.8725365875755178,
+              "citation": 3.106661361797159,
+              "generic": 2.926466909574332
+            },
+            "rank": [
+              "terminology",
+              "outline",
+              "synthesis",
+              "gap",
+              "corrections",
+              "retrieval",
+              "article",
+              "discussion"
+            ],
+            "top_three_rate": {
+              "synthesis": 0.56725,
+              "article": 0.0015,
+              "terminology": 0.985,
+              "corrections": 0.1725,
+              "retrieval": 0.103,
+              "outline": 0.73125,
+              "gap": 0.43675,
+              "discussion": 0.00275
+            }
+          },
+          {
+            "means": {
+              "synthesis": 3.169745149721929,
+              "article": 3.052546867001009,
+              "terminology": 3.232113036841617,
+              "corrections": 3.106586844538526,
+              "retrieval": 3.142807273646574,
+              "outline": 3.162005100400669,
+              "gap": 3.052731992178031,
+              "discussion": 3.1689818591174026,
+              "citation": 3.4204813831100966,
+              "generic": 3.0953178978260043
+            },
+            "rank": [
+              "terminology",
+              "synthesis",
+              "discussion",
+              "outline",
+              "retrieval",
+              "corrections",
+              "gap",
+              "article"
+            ],
+            "top_three_rate": {
+              "synthesis": 0.47,
+              "article": 0.05975,
+              "terminology": 0.76625,
+              "corrections": 0.1685,
+              "retrieval": 0.4,
+              "outline": 0.4675,
+              "gap": 0.1705,
+              "discussion": 0.4975
+            }
+          }
+        ],
+        "shared_top_three": [
+          "terminology",
+          "synthesis"
+        ],
+        "mean_shared_top_three_in_draws": 1.6385,
+        "identical_top_three_draw_rate": 0.07625,
+        "spearman": 0.5000000000000001
+      }
+    },
+    "multilingual-minilm/six_trial_sets": {
+      "thresholds": [
+        3.065412062229221,
+        3.5523688673225986
+      ],
+      "tune": {
+        "means": {
+          "no": 2.759787132322114,
+          "unsure": 3.4483795565740993,
+          "yes": 3.6245645337464314
+        },
+        "no_vs_unsure_auc": 0.9867109634551495,
+        "unsure_vs_yes_auc": 0.7186046511627907,
+        "mean_adjacent_auc": 0.8526578073089701,
+        "balanced_accuracy": 0.7782945736434108,
+        "confusion": [
+          [
+            14,
+            0,
+            0
+          ],
+          [
+            3,
+            23,
+            17
+          ],
+          [
+            0,
+            2,
+            8
+          ]
+        ]
+      },
+      "test": {
+        "means": {
+          "no": 2.8232938383842425,
+          "unsure": 3.412208033214066,
+          "yes": 3.731659673094179
+        },
+        "no_vs_unsure_auc": 0.9343434343434344,
+        "unsure_vs_yes_auc": 0.8571428571428571,
+        "mean_adjacent_auc": 0.8957431457431457,
+        "balanced_accuracy": 0.7441077441077442,
+        "confusion": [
+          [
+            14,
+            4,
+            0
+          ],
+          [
+            3,
+            10,
+            9
+          ],
+          [
+            0,
+            0,
+            14
+          ]
+        ]
+      },
+      "replay": {
+        "runs": [
+          {
+            "means": {
+              "synthesis": 3.316708630946417,
+              "article": 3.174520481146857,
+              "terminology": 3.3765517279185584,
+              "corrections": 3.269632101892263,
+              "retrieval": 3.282361755693933,
+              "outline": 3.3560812474624426,
+              "gap": 3.307001689613938,
+              "discussion": 3.1226573381305642,
+              "citation": 3.2752397915623943,
+              "generic": 3.1392087816971097
+            },
+            "rank": [
+              "terminology",
+              "outline",
+              "synthesis",
+              "gap",
+              "retrieval",
+              "corrections",
+              "article",
+              "discussion"
+            ],
+            "top_three_rate": {
+              "synthesis": 0.486,
+              "article": 0.00075,
+              "terminology": 0.93675,
+              "corrections": 0.099,
+              "retrieval": 0.242,
+              "outline": 0.81925,
+              "gap": 0.416,
+              "discussion": 0.00025
+            }
+          },
+          {
+            "means": {
+              "synthesis": 3.319944364306212,
+              "article": 3.2443015291197437,
+              "terminology": 3.2720273988766984,
+              "corrections": 3.2616796042141485,
+              "retrieval": 3.241023031633279,
+              "outline": 3.2906117845219116,
+              "gap": 3.2482681916452303,
+              "discussion": 3.2950064763318156,
+              "citation": 3.3758985522854843,
+              "generic": 3.258819407023373
+            },
+            "rank": [
+              "synthesis",
+              "discussion",
+              "outline",
+              "terminology",
+              "corrections",
+              "gap",
+              "article",
+              "retrieval"
+            ],
+            "top_three_rate": {
+              "synthesis": 0.76575,
+              "article": 0.0675,
+              "terminology": 0.36825,
+              "corrections": 0.17125,
+              "retrieval": 0.239,
+              "outline": 0.5185,
+              "gap": 0.241,
+              "discussion": 0.62875
+            }
+          }
+        ],
+        "shared_top_three": [
+          "outline",
+          "synthesis"
+        ],
+        "mean_shared_top_three_in_draws": 1.4145,
+        "identical_top_three_draw_rate": 0.03675,
+        "spearman": 0.2380952380952381
+      }
+    }
+  }
+}
