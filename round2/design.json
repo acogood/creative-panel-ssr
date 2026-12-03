@@ -1,0 +1,355 @@
+{
+  "audience": "U.S.-based PhD students writing or revising an English-language dissertation chapter.",
+  "context": "You see this text as an ad for Jenni, an academic writing tool, while scrolling. Answer as the writer described. Say what you would personally do this week.",
+  "assignments": [
+    {
+      "id": "p01",
+      "age": 28,
+      "location": "U.S. Midwest",
+      "discipline": "Engineering or computing",
+      "doctoral_stage": "Drafting an active dissertation chapter",
+      "academic_language": "Writes in English and also works in another language",
+      "ai_permission": "Has permission for bounded editing and reading support",
+      "project_area": "Reliability of water monitoring sensors",
+      "available_writing_time": "Two hours between teaching days"
+    },
+    {
+      "id": "p02",
+      "age": 34,
+      "location": "U.S. Northeast",
+      "discipline": "Engineering or computing",
+      "doctoral_stage": "Drafting an active dissertation chapter",
+      "academic_language": "Most academic work takes place in English",
+      "ai_permission": "Limits AI use to public sources or non-sensitive excerpts",
+      "project_area": "Accessible navigation interfaces",
+      "available_writing_time": "One evening after a shift"
+    },
+    {
+      "id": "p03",
+      "age": 30,
+      "location": "U.S. Northeast",
+      "discipline": "Engineering or computing",
+      "doctoral_stage": "Revising an active dissertation chapter from feedback",
+      "academic_language": "Most academic work takes place in English",
+      "ai_permission": "Supervisor has not clarified what AI use is allowed",
+      "project_area": "Software maintenance in local governments",
+      "available_writing_time": "One evening after a shift"
+    },
+    {
+      "id": "p04",
+      "age": 32,
+      "location": "U.S. South",
+      "discipline": "Engineering or computing",
+      "doctoral_stage": "Revising an active dissertation chapter from feedback",
+      "academic_language": "Most academic work takes place in English",
+      "ai_permission": "Has permission for bounded editing and reading support",
+      "project_area": "Battery lifetime forecasting",
+      "available_writing_time": "Short sessions before a commute"
+    },
+    {
+      "id": "p05",
+      "age": 29,
+      "location": "U.S. South",
+      "discipline": "Engineering or computing",
+      "doctoral_stage": "Finishing an active chapter and planning a possible manuscript",
+      "academic_language": "Most academic work takes place in English",
+      "ai_permission": "Limits AI use to public sources or non-sensitive excerpts",
+      "project_area": "Compiler diagnostics for novice programmers",
+      "available_writing_time": "Short sessions before a commute"
+    },
+    {
+      "id": "p06",
+      "age": 38,
+      "location": "U.S. West",
+      "discipline": "Engineering or computing",
+      "doctoral_stage": "Finishing an active chapter and planning a possible manuscript",
+      "academic_language": "Writes in English and also works in another language",
+      "ai_permission": "Supervisor has not clarified what AI use is allowed",
+      "project_area": "Dispatch of urban buses",
+      "available_writing_time": "Two hours between teaching days"
+    },
+    {
+      "id": "p07",
+      "age": 27,
+      "location": "U.S. Northeast",
+      "discipline": "Life or physical sciences",
+      "doctoral_stage": "Drafting an active dissertation chapter",
+      "academic_language": "Most academic work takes place in English",
+      "ai_permission": "Supervisor has not clarified what AI use is allowed",
+      "project_area": "Microclimates in restored grassland",
+      "available_writing_time": "Three uninterrupted writing mornings"
+    },
+    {
+      "id": "p08",
+      "age": 31,
+      "location": "U.S. South",
+      "discipline": "Life or physical sciences",
+      "doctoral_stage": "Drafting an active dissertation chapter",
+      "academic_language": "Most academic work takes place in English",
+      "ai_permission": "Has permission for bounded editing and reading support",
+      "project_area": "Optics in thin films",
+      "available_writing_time": "Two afternoons between meetings"
+    },
+    {
+      "id": "p09",
+      "age": 33,
+      "location": "U.S. South",
+      "discipline": "Life or physical sciences",
+      "doctoral_stage": "Revising an active dissertation chapter from feedback",
+      "academic_language": "Most academic work takes place in English",
+      "ai_permission": "Limits AI use to public sources or non-sensitive excerpts",
+      "project_area": "Changes in river sediment after storms",
+      "available_writing_time": "Two afternoons between meetings"
+    },
+    {
+      "id": "p10",
+      "age": 29,
+      "location": "U.S. West",
+      "discipline": "Life or physical sciences",
+      "doctoral_stage": "Revising an active dissertation chapter from feedback",
+      "academic_language": "Writes in English and also works in another language",
+      "ai_permission": "Supervisor has not clarified what AI use is allowed",
+      "project_area": "Behavior of pollinators in small parks",
+      "available_writing_time": "A weekend block and one weekday morning"
+    },
+    {
+      "id": "p11",
+      "age": 32,
+      "location": "U.S. West",
+      "discipline": "Life or physical sciences",
+      "doctoral_stage": "Finishing an active chapter and planning a possible manuscript",
+      "academic_language": "Writes in English and also works in another language",
+      "ai_permission": "Has permission for bounded editing and reading support",
+      "project_area": "Flow through porous materials",
+      "available_writing_time": "A weekend block and one weekday morning"
+    },
+    {
+      "id": "p12",
+      "age": 36,
+      "location": "U.S. Midwest",
+      "discipline": "Life or physical sciences",
+      "doctoral_stage": "Finishing an active chapter and planning a possible manuscript",
+      "academic_language": "Most academic work takes place in English",
+      "ai_permission": "Limits AI use to public sources or non-sensitive excerpts",
+      "project_area": "Greenhouse plant responses to humidity",
+      "available_writing_time": "Three uninterrupted writing mornings"
+    },
+    {
+      "id": "p13",
+      "age": 28,
+      "location": "U.S. South",
+      "discipline": "Social sciences or education",
+      "doctoral_stage": "Drafting an active dissertation chapter",
+      "academic_language": "Most academic work takes place in English",
+      "ai_permission": "Limits AI use to public sources or non-sensitive excerpts",
+      "project_area": "Public transit fare policy",
+      "available_writing_time": "One evening after a shift"
+    },
+    {
+      "id": "p14",
+      "age": 40,
+      "location": "U.S. West",
+      "discipline": "Social sciences or education",
+      "doctoral_stage": "Drafting an active dissertation chapter",
+      "academic_language": "Writes in English and also works in another language",
+      "ai_permission": "Supervisor has not clarified what AI use is allowed",
+      "project_area": "School counselor workloads",
+      "available_writing_time": "Short sessions before a commute"
+    },
+    {
+      "id": "p15",
+      "age": 35,
+      "location": "U.S. West",
+      "discipline": "Social sciences or education",
+      "doctoral_stage": "Revising an active dissertation chapter from feedback",
+      "academic_language": "Writes in English and also works in another language",
+      "ai_permission": "Has permission for bounded editing and reading support",
+      "project_area": "How households handle rent increases",
+      "available_writing_time": "Short sessions before a commute"
+    },
+    {
+      "id": "p16",
+      "age": 29,
+      "location": "U.S. Midwest",
+      "discipline": "Social sciences or education",
+      "doctoral_stage": "Revising an active dissertation chapter from feedback",
+      "academic_language": "Most academic work takes place in English",
+      "ai_permission": "Limits AI use to public sources or non-sensitive excerpts",
+      "project_area": "Workplace safety reporting",
+      "available_writing_time": "Two hours between teaching days"
+    },
+    {
+      "id": "p17",
+      "age": 33,
+      "location": "U.S. Midwest",
+      "discipline": "Social sciences or education",
+      "doctoral_stage": "Finishing an active chapter and planning a possible manuscript",
+      "academic_language": "Most academic work takes place in English",
+      "ai_permission": "Supervisor has not clarified what AI use is allowed",
+      "project_area": "Access to public library services",
+      "available_writing_time": "Two hours between teaching days"
+    },
+    {
+      "id": "p18",
+      "age": 30,
+      "location": "U.S. Northeast",
+      "discipline": "Social sciences or education",
+      "doctoral_stage": "Finishing an active chapter and planning a possible manuscript",
+      "academic_language": "Most academic work takes place in English",
+      "ai_permission": "Has permission for bounded editing and reading support",
+      "project_area": "Small business adoption of online forms",
+      "available_writing_time": "One evening after a shift"
+    },
+    {
+      "id": "p19",
+      "age": 29,
+      "location": "U.S. West",
+      "discipline": "Humanities or arts",
+      "doctoral_stage": "Drafting an active dissertation chapter",
+      "academic_language": "Writes in English and also works in another language",
+      "ai_permission": "Has permission for bounded editing and reading support",
+      "project_area": "Poetry written in two languages",
+      "available_writing_time": "Two afternoons between meetings"
+    },
+    {
+      "id": "p20",
+      "age": 42,
+      "location": "U.S. Midwest",
+      "discipline": "Humanities or arts",
+      "doctoral_stage": "Drafting an active dissertation chapter",
+      "academic_language": "Most academic work takes place in English",
+      "ai_permission": "Limits AI use to public sources or non-sensitive excerpts",
+      "project_area": "Oral histories of industrial towns",
+      "available_writing_time": "A weekend block and one weekday morning"
+    },
+    {
+      "id": "p21",
+      "age": 31,
+      "location": "U.S. Midwest",
+      "discipline": "Humanities or arts",
+      "doctoral_stage": "Revising an active dissertation chapter from feedback",
+      "academic_language": "Most academic work takes place in English",
+      "ai_permission": "Supervisor has not clarified what AI use is allowed",
+      "project_area": "How museum labels describe a collection",
+      "available_writing_time": "A weekend block and one weekday morning"
+    },
+    {
+      "id": "p22",
+      "age": 34,
+      "location": "U.S. Northeast",
+      "discipline": "Humanities or arts",
+      "doctoral_stage": "Revising an active dissertation chapter from feedback",
+      "academic_language": "Most academic work takes place in English",
+      "ai_permission": "Has permission for bounded editing and reading support",
+      "project_area": "Score annotations in chamber music",
+      "available_writing_time": "Three uninterrupted writing mornings"
+    },
+    {
+      "id": "p23",
+      "age": 35,
+      "location": "U.S. Northeast",
+      "discipline": "Humanities or arts",
+      "doctoral_stage": "Finishing an active chapter and planning a possible manuscript",
+      "academic_language": "Most academic work takes place in English",
+      "ai_permission": "Limits AI use to public sources or non-sensitive excerpts",
+      "project_area": "Neighborhood planning in local archives",
+      "available_writing_time": "Three uninterrupted writing mornings"
+    },
+    {
+      "id": "p24",
+      "age": 37,
+      "location": "U.S. South",
+      "discipline": "Humanities or arts",
+      "doctoral_stage": "Finishing an active chapter and planning a possible manuscript",
+      "academic_language": "Writes in English and also works in another language",
+      "ai_permission": "Supervisor has not clarified what AI use is allowed",
+      "project_area": "Food imagery in contemporary theater",
+      "available_writing_time": "Two afternoons between meetings"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "synthesis",
+      "name": "Four authors. What’s your point?",
+      "kind": "candidate",
+      "text": "Four authors. What’s your point?\nA literature review can read like a list of papers. Ask Jenni about how two papers bear on the same question. Open the sources and write the point that connects them.\nTry this workflow in Jenni this week."
+    },
+    {
+      "id": "article",
+      "name": "Which result is the paper about?",
+      "kind": "candidate",
+      "text": "Which result is the paper about?\nTurning a dissertation chapter into a first article? Ask Jenni what each result contributes to your draft. Pick the one the paper should lead with and write a sentence for the abstract.\nTry this workflow in Jenni this week."
+    },
+    {
+      "id": "terminology",
+      "name": "Would you use that word in your defense?",
+      "kind": "candidate",
+      "text": "Would you use that word in your defense?\nAn edit can make a sentence smoother and change a term you defined. Ask Jenni for a clearer sentence that keeps your chosen term. Read the suggestion and decide what to keep.\nTry this workflow in Jenni this week."
+    },
+    {
+      "id": "corrections",
+      "name": "Where did you fix it?",
+      "kind": "candidate",
+      "text": "Where did you fix it?\nYour committee asked for a revision. Ask Jenni for help with the passage you want to change. Add the comment, your edit and the page number to your own list of changes.\nTry this workflow in Jenni this week."
+    },
+    {
+      "id": "retrieval",
+      "name": "The paper you remember but can’t name",
+      "kind": "candidate",
+      "text": "The paper you remember but can’t name\nYou remember a method but not which paper used it. Ask Jenni about the detail across a set of PDFs you already saved. Open the cited paper and check the methods passage.\nTry this workflow in Jenni this week."
+    },
+    {
+      "id": "outline",
+      "name": "Read your chapter in six lines",
+      "kind": "candidate",
+      "text": "Read your chapter in six lines\nA full draft can hide the shape of your argument. Ask Jenni to describe what each section does in one line. Read the outline and move the section that comes too late.\nTry this workflow in Jenni this week."
+    },
+    {
+      "id": "gap",
+      "name": "Before you save another paper, name the gap",
+      "kind": "candidate",
+      "text": "Before you save another paper, name the gap\nYou can keep collecting papers or decide what this section still needs. Ask Jenni about one missing detail across your sources. Use what you find to write a narrower search question.\nTry this workflow in Jenni this week."
+    },
+    {
+      "id": "discussion",
+      "name": "Your discussion is repeating your results",
+      "kind": "candidate",
+      "text": "Your discussion is repeating your results\nYour Discussion repeats a line from Results. Ask Jenni what question this passage needs to answer. Use the result you already reported to write one sentence on why it matters.\nTry this workflow in Jenni this week."
+    },
+    {
+      "id": "citation",
+      "name": "Citations in seconds",
+      "kind": "control",
+      "text": "Citations in seconds\nThe source is already in your library. Open your draft in Jenni and pick the paper while you write. Put the citation in the text and keep your place in the draft.\nTry this workflow in Jenni this week."
+    },
+    {
+      "id": "generic",
+      "name": "A better way to write",
+      "kind": "weak",
+      "text": "A better way to write\nAcademic writing is a lot of work. Jenni brings writing tools into one editor. Give it a try when you have something to write and see what it can do for you.\nTry this workflow in Jenni this week."
+    }
+  ],
+  "anchor_sets": [
+    [
+      "I will not use this workflow.",
+      "I doubt I would try it.",
+      "I have not decided whether to try it.",
+      "I am likely to give this a try.",
+      "I will try this workflow this week."
+    ],
+    [
+      "No, I am going to pass.",
+      "I would probably stick with my current workflow.",
+      "I could go either way.",
+      "I think I would test it.",
+      "Yes, I plan to use this right away."
+    ],
+    [
+      "I would skip this and continue as I am.",
+      "I am leaning against using it.",
+      "I feel undecided about using this.",
+      "I am leaning toward using it.",
+      "I would start using it on my current draft."
+    ]
+  ]
+}

@@ -1,0 +1,252 @@
+[
+  {
+    "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "anchors": [
+      "I will not use this workflow.",
+      "I doubt I would try it.",
+      "I have not decided whether to try it.",
+      "I am likely to give this a try.",
+      "I will try this workflow this week."
+    ],
+    "scores": {
+      "no": {
+        "I'll stick to what I already do and leave this alone.": 2.4906836900365823,
+        "This is a pass for me.": 3.0504872698312244,
+        "No thanks, I won't be using it on my draft.": 2.3210837197804164,
+        "I'm not going to test it this week.": 3.1845638588530543,
+        "I will avoid that workflow for now.": 2.779960919392655,
+        "I'll keep using my current method instead.": 2.83727992935125,
+        "There is no reason for me to open it this week.": 2.9086768226539106,
+        "I'd skip this even if I had time this week.": 3.496629855742264
+      },
+      "unsure": {
+        "Maybe, if I have a spare afternoon.": 2.7088733200699897,
+        "I'm on the fence about it.": 2.913697056770677,
+        "I'd need to see what the upload involves before I decide.": 3.393176009394536,
+        "I haven't made up my mind yet.": 3.361114790683764,
+        "It depends on what my supervisor says.": 2.5186152666944155,
+        "I'm still debating whether it's worth a try.": 3.1660114643237303,
+        "I could see myself trying it, but I'm unsure.": 2.933922748645831,
+        "I'd have to think about whether I'd use it.": 2.758164665222207
+      },
+      "yes": {
+        "I'll give this a go on my chapter tomorrow.": 3.80311347121673,
+        "I'll open Jenni and test this on an excerpt.": 4.132418227156514,
+        "Yes, I'm going to do this before Friday.": 3.539032629076602,
+        "I'm ready to try it with my current draft.": 3.169614089049029,
+        "I'll try that with a paper at my next writing session.": 4.195284229393114,
+        "Count me in. I'll give it a shot today.": 3.5444295503683207,
+        "I plan to use this for the next paragraph I write.": 3.1436612802535127,
+        "I want to take it for a spin on the draft I'm working on.": 3.3098359799262216
+      }
+    },
+    "means": {
+      "no": 2.8836707582051697,
+      "unsure": 2.969196915225644,
+      "yes": 3.6046736820550054
+    },
+    "yes_no_gap": -0.3529685754887515,
+    "passed": false
+  },
+  {
+    "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "anchors": [
+      "No, I am going to pass.",
+      "I would probably stick with my current workflow.",
+      "I could go either way.",
+      "I think I would test it.",
+      "Yes, I plan to use this right away."
+    ],
+    "scores": {
+      "no": {
+        "I'll stick to what I already do and leave this alone.": 2.506341812627414,
+        "This is a pass for me.": 1.3910219452633625,
+        "No thanks, I won't be using it on my draft.": 3.004874563788001,
+        "I'm not going to test it this week.": 3.1741793714294095,
+        "I will avoid that workflow for now.": 2.6582190997004584,
+        "I'll keep using my current method instead.": 2.96924342993783,
+        "There is no reason for me to open it this week.": 3.4345518833057014,
+        "I'd skip this even if I had time this week.": 3.340803804199494
+      },
+      "unsure": {
+        "Maybe, if I have a spare afternoon.": 3.2757530883041075,
+        "I'm on the fence about it.": 2.418275497569022,
+        "I'd need to see what the upload involves before I decide.": 2.9039699064158655,
+        "I haven't made up my mind yet.": 2.501536055931032,
+        "It depends on what my supervisor says.": 3.0555921226670852,
+        "I'm still debating whether it's worth a try.": 3.8219932734297295,
+        "I could see myself trying it, but I'm unsure.": 3.6380776235872845,
+        "I'd have to think about whether I'd use it.": 3.6698954728339217
+      },
+      "yes": {
+        "I'll give this a go on my chapter tomorrow.": 2.6526692886168917,
+        "I'll open Jenni and test this on an excerpt.": 3.4629060183769136,
+        "Yes, I'm going to do this before Friday.": 3.1111495906888593,
+        "I'm ready to try it with my current draft.": 3.171533999529733,
+        "I'll try that with a paper at my next writing session.": 2.762745115440814,
+        "Count me in. I'll give it a shot today.": 2.207733621373553,
+        "I plan to use this for the next paragraph I write.": 3.689981019625342,
+        "I want to take it for a spin on the draft I'm working on.": 2.587881973489243
+      }
+    },
+    "means": {
+      "no": 2.809904488781459,
+      "unsure": 3.160636630092256,
+      "yes": 2.9558250783926687
+    },
+    "yes_no_gap": -1.2268182619321486,
+    "passed": false
+  },
+  {
+    "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "anchors": [
+      "I would skip this and continue as I am.",
+      "I am leaning against using it.",
+      "I feel undecided about using this.",
+      "I am leaning toward using it.",
+      "I would start using it on my current draft."
+    ],
+    "scores": {
+      "no": {
+        "I'll stick to what I already do and leave this alone.": 2.102182208865642,
+        "This is a pass for me.": 2.406199324160399,
+        "No thanks, I won't be using it on my draft.": 3.9757892046001224,
+        "I'm not going to test it this week.": 3.1806285764403817,
+        "I will avoid that workflow for now.": 2.4286454657777794,
+        "I'll keep using my current method instead.": 2.9237946002912363,
+        "There is no reason for me to open it this week.": 3.541197614107685,
+        "I'd skip this even if I had time this week.": 1.8799806857252794
+      },
+      "unsure": {
+        "Maybe, if I have a spare afternoon.": 2.8579990984130443,
+        "I'm on the fence about it.": 3.1875296723390663,
+        "I'd need to see what the upload involves before I decide.": 3.914296428504054,
+        "I haven't made up my mind yet.": 2.6811326868629104,
+        "It depends on what my supervisor says.": 3.7209524244351204,
+        "I'm still debating whether it's worth a try.": 3.2922978741883533,
+        "I could see myself trying it, but I'm unsure.": 3.221297462783207,
+        "I'd have to think about whether I'd use it.": 3.404433223720371
+      },
+      "yes": {
+        "I'll give this a go on my chapter tomorrow.": 3.0425474392446805,
+        "I'll open Jenni and test this on an excerpt.": 2.928082380745459,
+        "Yes, I'm going to do this before Friday.": 1.6632341002344866,
+        "I'm ready to try it with my current draft.": 4.354223905454401,
+        "I'll try that with a paper at my next writing session.": 3.9727673896834084,
+        "Count me in. I'll give it a shot today.": 2.994226259607771,
+        "I plan to use this for the next paragraph I write.": 3.571247595731415,
+        "I want to take it for a spin on the draft I'm working on.": 4.417184870924701
+      }
+    },
+    "means": {
+      "no": 2.8048022099960654,
+      "unsure": 3.284992358905766,
+      "yes": 3.36793924270329
+    },
+    "yes_no_gap": -2.312555104365636,
+    "passed": false
+  },
+  {
+    "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "anchors": [
+      "Skip, pass, stay with my current workflow, no intention to use.",
+      "Doubtful, skeptical, unlikely.",
+      "Maybe, unsure, on the fence, undecided, it depends.",
+      "Likely, interested, willing.",
+      "Yes, try, use, test, experiment, give it a shot, give it a go, take it for a spin."
+    ],
+    "scores": {
+      "no": {
+        "I'll stick to what I already do and leave this alone.": 1.9672972790359797,
+        "This is a pass for me.": 1.8629479483348323,
+        "No thanks, I won't be using it on my draft.": 3.0674474308299073,
+        "I'm not going to test it this week.": 3.3081228487602323,
+        "I will avoid that workflow for now.": 1.452751702092037,
+        "I'll keep using my current method instead.": 2.7444546426092664,
+        "There is no reason for me to open it this week.": 3.5709116044116485,
+        "I'd skip this even if I had time this week.": 1.9642046697776818
+      },
+      "unsure": {
+        "Maybe, if I have a spare afternoon.": 3.499807040599827,
+        "I'm on the fence about it.": 3.0482955978996533,
+        "I'd need to see what the upload involves before I decide.": 2.7315129675128853,
+        "I haven't made up my mind yet.": 2.7887065200912855,
+        "It depends on what my supervisor says.": 3.047342907441293,
+        "I'm still debating whether it's worth a try.": 3.669320984123395,
+        "I could see myself trying it, but I'm unsure.": 3.5939845225143143,
+        "I'd have to think about whether I'd use it.": 3.8186383959642978
+      },
+      "yes": {
+        "I'll give this a go on my chapter tomorrow.": 2.879636967209102,
+        "I'll open Jenni and test this on an excerpt.": 4.206087877111712,
+        "Yes, I'm going to do this before Friday.": 3.6367874142840266,
+        "I'm ready to try it with my current draft.": 2.9511672651582885,
+        "I'll try that with a paper at my next writing session.": 3.1842964650705574,
+        "Count me in. I'll give it a shot today.": 3.637671626473111,
+        "I plan to use this for the next paragraph I write.": 2.0017089750761814,
+        "I want to take it for a spin on the draft I'm working on.": 2.9763210849667088
+      }
+    },
+    "means": {
+      "no": 2.4922672657314484,
+      "unsure": 3.274701117018369,
+      "yes": 3.184209709418711
+    },
+    "yes_no_gap": -1.569202629335467,
+    "passed": false
+  },
+  {
+    "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "anchors": [
+      "Pass on it, avoid it, stick with my current method, no thanks, leave it alone.",
+      "Unlikely, not keen, doubtful, leaning against it.",
+      "Undecided, unsure, conditional, maybe, reservation, need to think.",
+      "Open to it, interested, probably, leaning toward using it.",
+      "I'll test it on my draft, ready to try, going to give it a go, start using it right away."
+    ],
+    "scores": {
+      "no": {
+        "I'll stick to what I already do and leave this alone.": 2.536630662284165,
+        "This is a pass for me.": 2.2766801232935023,
+        "No thanks, I won't be using it on my draft.": 3.98377357304828,
+        "I'm not going to test it this week.": 3.673856607553757,
+        "I will avoid that workflow for now.": 2.449483681671036,
+        "I'll keep using my current method instead.": 2.457807949388773,
+        "There is no reason for me to open it this week.": 3.809534112235272,
+        "I'd skip this even if I had time this week.": 2.4135932335568757
+      },
+      "unsure": {
+        "Maybe, if I have a spare afternoon.": 3.0984228286232245,
+        "I'm on the fence about it.": 3.910774361895071,
+        "I'd need to see what the upload involves before I decide.": 4.039002024890264,
+        "I haven't made up my mind yet.": 3.1130840079485207,
+        "It depends on what my supervisor says.": 3.618802794001426,
+        "I'm still debating whether it's worth a try.": 4.033090498502366,
+        "I could see myself trying it, but I'm unsure.": 3.3385702120637504,
+        "I'd have to think about whether I'd use it.": 3.759117006092426
+      },
+      "yes": {
+        "I'll give this a go on my chapter tomorrow.": 3.105496449756645,
+        "I'll open Jenni and test this on an excerpt.": 3.739949984405719,
+        "Yes, I'm going to do this before Friday.": 3.6392794387852154,
+        "I'm ready to try it with my current draft.": 4.464188238757769,
+        "I'll try that with a paper at my next writing session.": 3.4551465934622083,
+        "Count me in. I'll give it a shot today.": 3.715712499870185,
+        "I plan to use this for the next paragraph I write.": 3.272829073347597,
+        "I want to take it for a spin on the draft I'm working on.": 4.614260947324424
+      }
+    },
+    "means": {
+      "no": 2.9501699928789575,
+      "unsure": 3.613857966752131,
+      "yes": 3.7508579032137206
+    },
+    "yes_no_gap": -0.8782771232916353,
+    "passed": false
+  }
+]

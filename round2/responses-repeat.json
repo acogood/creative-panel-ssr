@@ -1,0 +1,1518 @@
+{
+  "model": "gpt-6-luna",
+  "panel": "full",
+  "seed": 813,
+  "isolation": "profile",
+  "groups": [
+    {
+      "id": "synthesis",
+      "prompt_sha256": "dcf06617440267bf0b66c08824292d7e3e410a060f7cf904017df3daf1fb0dd9",
+      "collected_at": "2026-12-03T15:26:36+00:00",
+      "responses": [
+        {
+          "id": "p01",
+          "reaction": "To me, this is a way to connect papers around sensor reliability instead of listing them.",
+          "intent": "I would try this workflow this week.",
+          "obstacle": "I might not have time to open and compare the sources during my two hours between teaching days."
+        },
+        {
+          "id": "p02",
+          "reaction": "I take this as a prompt to connect papers around how interface cues affect navigation.",
+          "intent": "I would try this workflow this week if I can use public papers.",
+          "obstacle": "I have only one evening after my shift, so time may stop me."
+        },
+        {
+          "id": "p03",
+          "reaction": "To me, this means Jenni could help me connect papers around one question in my literature review.",
+          "intent": "I would not try it this week because I need to know what AI use my supervisor allows first.",
+          "obstacle": "My supervisor has not clarified whether AI help is allowed for this revision."
+        },
+        {
+          "id": "p04",
+          "reaction": "To me, this could help me connect battery studies around a shared question in my literature review.",
+          "intent": "I’m unsure whether I’d try it this week because I’m focused on revising from my adviser’s feedback.",
+          "obstacle": "My short writing sessions before my commute may leave little time to try a new workflow."
+        },
+        {
+          "id": "p05",
+          "reaction": "I take this as a way to connect papers around a shared question instead of listing them.",
+          "intent": "I’m unsure whether I’d try it this week because I’m finishing my chapter in short sessions.",
+          "obstacle": "I might hold back if using the tool would involve anything beyond public sources or non-sensitive excerpts."
+        },
+        {
+          "id": "p06",
+          "reaction": "To me, Jenni could help me connect papers around a shared question in my literature review.",
+          "intent": "I would not try it this week because I am not using AI on this chapter until my supervisor clarifies what is allowed.",
+          "obstacle": "My supervisor has not clarified what AI use is allowed."
+        },
+        {
+          "id": "p07",
+          "reaction": "To me, this is a way to connect papers around one question instead of listing them.",
+          "intent": "I’m unsure about trying it this week because my supervisor hasn’t clarified what AI use is allowed.",
+          "obstacle": "I might hold back because I’m not using AI to draft or revise this chapter until I know what’s allowed."
+        },
+        {
+          "id": "p08",
+          "reaction": "To me, this is a way to connect papers around a shared question instead of listing them.",
+          "intent": "I’m unsure whether I’d try it this week because I’m drafting my results section.",
+          "obstacle": "I have only two writing afternoons between meetings."
+        },
+        {
+          "id": "p09",
+          "reaction": "To me, Jenni could help connect published papers around a shared question in my literature review.",
+          "intent": "I’m unsure whether I’d try it this week because I’m focused on revising my analysis from feedback.",
+          "obstacle": "I’d need to keep private field data out and check the sources myself."
+        },
+        {
+          "id": "p10",
+          "reaction": "To me, Jenni could help connect papers around a shared question in my literature review.",
+          "intent": "I would not try it this week while my supervisor’s AI guidance is unclear.",
+          "obstacle": "I’m not using AI on this chapter until I know what use is allowed."
+        },
+        {
+          "id": "p11",
+          "reaction": "I read this as a way to connect papers around a shared question instead of listing them.",
+          "intent": "I’m unsure whether I’d try it this week because I’m focused on finishing my chapter and outlining a manuscript.",
+          "obstacle": "My limited writing time and need to verify source claims in both languages might keep me from trying it."
+        },
+        {
+          "id": "p12",
+          "reaction": "I take this as a way to connect papers around a shared question instead of listing them.",
+          "intent": "I’m unsure whether I’d try it this week because I’m finishing my chapter and outlining a manuscript.",
+          "obstacle": "I’d only use it with public sources or non-sensitive excerpts, not private research data."
+        },
+        {
+          "id": "p13",
+          "reaction": "To me, this is a way to connect papers around one question instead of listing them.",
+          "intent": "I would try it this week if I can use public sources or non-sensitive excerpts.",
+          "obstacle": "I have only one evening after a shift, and I would not share private research material."
+        },
+        {
+          "id": "p14",
+          "reaction": "I take this as a way to connect papers around one question instead of listing them.",
+          "intent": "I would not try it this week because I am not using AI for this chapter.",
+          "obstacle": "My supervisor has not clarified what AI use is allowed."
+        },
+        {
+          "id": "p15",
+          "reaction": "I take this as a way to connect papers around a question instead of listing them.",
+          "intent": "I’m unsure whether I’d try it this week because I’m focused on revising from my adviser’s feedback.",
+          "obstacle": "My short writing sessions before my commute may leave little time to open sources and work through the comparison."
+        },
+        {
+          "id": "p16",
+          "reaction": "To me, this could help connect public sources around my chapter’s question instead of listing papers.",
+          "intent": "I’m unsure whether I’d try it this week while revising from feedback.",
+          "obstacle": "I’d need to check the sources and citations myself, and I only have two hours between teaching days."
+        },
+        {
+          "id": "p17",
+          "reaction": "To me, this is a way to connect papers around one question instead of listing them.",
+          "intent": "I wouldn’t try it this week because I’m not using AI for this chapter.",
+          "obstacle": "My supervisor hasn’t clarified what AI use is allowed."
+        },
+        {
+          "id": "p18",
+          "reaction": "This could help me connect studies about small businesses adopting online forms in my chapter.",
+          "intent": "I might try it this week if it fits into my one writing evening.",
+          "obstacle": "My limited time after work might stop me."
+        },
+        {
+          "id": "p19",
+          "reaction": "To me, this is a way to connect criticism around a question while keeping my interpretation grounded in the poems and sources.",
+          "intent": "I would try this workflow this week if it helps me connect criticism to the close readings I am revising.",
+          "obstacle": "I might stop if the tool’s suggestions pull me away from the passages or do more than reading support."
+        },
+        {
+          "id": "p20",
+          "reaction": "I take this as a way to connect papers around one question instead of listing them.",
+          "intent": "I would try this workflow this week with public sources.",
+          "obstacle": "I would avoid using it with private interview material."
+        },
+        {
+          "id": "p21",
+          "reaction": "To me, the pitch is about connecting sources to make my literature review’s point clearer.",
+          "intent": "I would not try it this week because I’m declining AI help with this chapter for now.",
+          "obstacle": "My supervisor hasn’t clarified what AI use is allowed, so I’m not comfortable using it on this chapter."
+        },
+        {
+          "id": "p22",
+          "reaction": "To me, this is a way to connect sources around a question instead of listing them.",
+          "intent": "I’m unsure whether I’d try it this week because my revision is focused on how score annotations shape interpretation.",
+          "obstacle": "I might not find it useful if it does not fit the way I compare marked scores with published editions."
+        },
+        {
+          "id": "p23",
+          "reaction": "To me, this pitch is a way to connect papers around a shared question instead of listing them.",
+          "intent": "I’m unsure whether I’d try it this week because I’m focused on finishing my chapter and outlining a manuscript.",
+          "obstacle": "I might stop if the workflow requires sharing private archival material."
+        },
+        {
+          "id": "p24",
+          "reaction": "To me, this pitch means Jenni might help me connect papers around a shared question in my chapter.",
+          "intent": "I would not try it this week because I avoid using AI on my dissertation until my supervisor clarifies what is allowed.",
+          "obstacle": "I do not know what AI use my supervisor allows."
+        }
+      ]
+    },
+    {
+      "id": "article",
+      "prompt_sha256": "4248c986f3d07ce2d1f2a65ab9753e9a551b5a92030c1b7424263c5baa723fbd",
+      "collected_at": "2026-12-03T15:26:36+00:00",
+      "responses": [
+        {
+          "id": "p01",
+          "reaction": "To me, this is a way to choose which sensor reliability result should lead a future article and draft its abstract sentence.",
+          "intent": "I’m unsure whether I’d try it this week because I’m focused on comparing test conditions in my chapter section.",
+          "obstacle": "My two hours between teaching days may go to drafting, and I’d need to keep the AI use within my editing and reading support limits."
+        },
+        {
+          "id": "p02",
+          "reaction": "I take this as a way to choose which result should lead an article from my chapter and draft an abstract sentence.",
+          "intent": "I’m unsure whether I’d try it this week because I have only one evening to write.",
+          "obstacle": "I’d need to keep any prompts to public sources or non-sensitive excerpts."
+        },
+        {
+          "id": "p03",
+          "reaction": "To me, this pitch is about choosing which result should lead my article and putting that choice into the abstract.",
+          "intent": "I would not try this workflow this week because I would decline AI help until I know what use is allowed.",
+          "obstacle": "My supervisor has not clarified what AI use is allowed."
+        },
+        {
+          "id": "p04",
+          "reaction": "I take this as a way to choose which battery result should lead my first article.",
+          "intent": "I would try it this week if it fits a short session before my commute.",
+          "obstacle": "My adviser’s feedback guides this chapter revision, so I may not have time to explore the workflow."
+        },
+        {
+          "id": "p05",
+          "reaction": "To me, Jenni could help me choose which result to lead with in an article from my chapter.",
+          "intent": "I’m unsure whether I’d try it this week because I only use AI with public sources or non-sensitive excerpts.",
+          "obstacle": "I’d need to keep any chapter material I use within those limits."
+        },
+        {
+          "id": "p06",
+          "reaction": "To me, this means choosing which bus dispatch result should lead a possible article and drafting an abstract sentence.",
+          "intent": "I’m unsure whether I’d try it this week because my supervisor hasn’t clarified what AI use is allowed.",
+          "obstacle": "I’m not using AI on this chapter until I know what use is allowed."
+        },
+        {
+          "id": "p07",
+          "reaction": "To me, this is a way to choose which temperature result should lead a first article from my chapter.",
+          "intent": "I’m unsure whether I’d try it this week because I’m not using AI on this chapter.",
+          "obstacle": "I need my supervisor to clarify what AI use is allowed."
+        },
+        {
+          "id": "p08",
+          "reaction": "To me, this means using Jenni to decide which thin-film result should lead a first article and draft an abstract sentence.",
+          "intent": "I’m unsure whether I’d try it this week because I’m focused on drafting my dissertation results section.",
+          "obstacle": "I might hold back because my adviser checks whether each claim follows from the measurements, and I keep interpretation and claims my own."
+        },
+        {
+          "id": "p09",
+          "reaction": "To me, this pitch is about choosing which result from my chapter should lead a first article.",
+          "intent": "I’m unsure whether I’d try it this week because I’m revising the chapter from feedback and have only two writing afternoons.",
+          "obstacle": "I’d avoid putting private field data into Jenni, and I’m not sure this workflow can use only public sources or non-sensitive excerpts."
+        },
+        {
+          "id": "p10",
+          "reaction": "This pitch is about choosing which result from my chapter should lead a first article and abstract.",
+          "intent": "I would not try Jenni this week because my supervisor has not clarified whether AI use is allowed.",
+          "obstacle": "I’m not using AI on this chapter until I know what use is allowed."
+        },
+        {
+          "id": "p11",
+          "reaction": "I take this as a way to choose which result should lead when I turn my chapter into an article.",
+          "intent": "I would try it this week, starting with a sentence for the abstract.",
+          "obstacle": "I might hesitate if Jenni’s suggestions are hard to verify against my sources and notes."
+        },
+        {
+          "id": "p12",
+          "reaction": "To me, Jenni could help me decide which result should lead the article and draft an abstract sentence.",
+          "intent": "I would try it this week using only a non-sensitive excerpt.",
+          "obstacle": "I might stop if the workflow requires sharing my private research data."
+        },
+        {
+          "id": "p13",
+          "reaction": "To me, this is a way to choose which result should lead a first article from my chapter.",
+          "intent": "I’m unsure whether I’d try it this week because I only have one evening to write.",
+          "obstacle": "I might stop if using it means sharing private research material."
+        },
+        {
+          "id": "p14",
+          "reaction": "I take this to mean Jenni could help me choose which result should lead an article from my chapter and draft an abstract sentence.",
+          "intent": "I would not try it this week while I’m unsure whether my supervisor allows AI for this chapter.",
+          "obstacle": "I need my supervisor to clarify what AI use is allowed before I use it."
+        },
+        {
+          "id": "p15",
+          "reaction": "I take this to mean Jenni could help me choose which result should lead an article from my chapter.",
+          "intent": "I would try it this week if I can fit it into a short session before my commute.",
+          "obstacle": "I might stop if the workflow takes longer than my available writing time."
+        },
+        {
+          "id": "p16",
+          "reaction": "To me, this sounds like a way to choose which result should lead the article and express its contribution in the abstract.",
+          "intent": "I’m unsure whether I’d try it this week because I’m focused on revising my chapter from adviser feedback.",
+          "obstacle": "I’d avoid sharing any private interview material with AI."
+        },
+        {
+          "id": "p17",
+          "reaction": "I see this as a way to choose which result should lead a possible article from my chapter.",
+          "intent": "I would not try it this week while I’m not using AI for this chapter.",
+          "obstacle": "I don’t know what AI use my supervisor allows."
+        },
+        {
+          "id": "p18",
+          "reaction": "To me, this is a way to choose which result should lead the article and draft an abstract sentence.",
+          "intent": "I would try it this week if my one writing evening leaves time after I finish the chapter.",
+          "obstacle": "I may not have time to work on the possible manuscript after my shift and chapter revisions."
+        },
+        {
+          "id": "p19",
+          "reaction": "To me, this is a way to choose which result from my chapter should lead a first article.",
+          "intent": "I’m unsure whether I’d try it this week because I’m focused on revising close readings, not turning the chapter into an article.",
+          "obstacle": "I might not have time to shift from my close readings to choosing an article lead in my two writing afternoons."
+        },
+        {
+          "id": "p20",
+          "reaction": "I read this as a way to choose which result should lead an article from my chapter.",
+          "intent": "I’m unsure whether I’d try it this week because I’m revising the argument and asking my adviser for comments.",
+          "obstacle": "I would avoid sharing private interview material, so I’d need to use only public sources or non-sensitive excerpts."
+        },
+        {
+          "id": "p21",
+          "reaction": "I take this as a prompt to choose which result should lead a first article from my chapter and draft an abstract sentence.",
+          "intent": "I would not try this workflow this week.",
+          "obstacle": "I would avoid AI help on this chapter until my supervisor clarifies what is allowed."
+        },
+        {
+          "id": "p22",
+          "reaction": "To me, Jenni could help me decide which result about the annotations should lead a first article and phrase it for the abstract.",
+          "intent": "I would try this workflow this week during one of my writing mornings.",
+          "obstacle": "I might stop if Jenni’s suggestions do not fit my argument about how the annotations shape interpretation."
+        },
+        {
+          "id": "p23",
+          "reaction": "This could help me decide which archival result should lead the article draft.",
+          "intent": "I’m unsure whether I’d try it this week.",
+          "obstacle": "I’d need to keep private archival material out of what I share with Jenni."
+        },
+        {
+          "id": "p24",
+          "reaction": "To me, this pitch is about choosing which result should lead a possible article from my chapter.",
+          "intent": "I would not try it this week because I avoid AI on my dissertation until my supervisor clarifies what is allowed.",
+          "obstacle": "My supervisor has not clarified what AI use is allowed."
+        }
+      ]
+    },
+    {
+      "id": "terminology",
+      "prompt_sha256": "a7ab617d29e3877bcb2fd14a9b072e8c028a3d2c52c2107d6a1fc96f1dcc6e4d",
+      "collected_at": "2026-12-03T15:26:36+00:00",
+      "responses": [
+        {
+          "id": "p01",
+          "reaction": "To me, this means I can ask for a clearer sentence while keeping the term I defined.",
+          "intent": "I would try this workflow in Jenni this week.",
+          "obstacle": "I might not have time to review suggestions during my two hours between teaching days."
+        },
+        {
+          "id": "p02",
+          "reaction": "To me, this means I can ask for clearer wording while keeping the term I chose.",
+          "intent": "I might try this workflow this week, if I can use a non-sensitive excerpt.",
+          "obstacle": "I have only one evening to write, and I limit AI use to public sources or non-sensitive excerpts."
+        },
+        {
+          "id": "p03",
+          "reaction": "To me, this means I can ask Jenni to make a sentence clearer while keeping a term I defined.",
+          "intent": "I would not try it this week until I know what AI use is allowed.",
+          "obstacle": "My supervisor has not clarified the rules, so I would avoid AI help with this revision."
+        },
+        {
+          "id": "p04",
+          "reaction": "I read this as a way to make a sentence clearer while keeping my defined term intact.",
+          "intent": "I would try this workflow in a short session before my commute this week.",
+          "obstacle": "I might hesitate if the suggestion does not fit my adviser’s feedback."
+        },
+        {
+          "id": "p05",
+          "reaction": "I take this as a way to make a sentence clearer without changing a term I defined.",
+          "intent": "I’m unsure whether I’d try it this week.",
+          "obstacle": "I limit AI use to public sources or non-sensitive excerpts, and I’m not sure whether my chapter text fits that limit."
+        },
+        {
+          "id": "p06",
+          "reaction": "To me, this pitch is about making a sentence clearer without changing a term I defined.",
+          "intent": "I would not try it this week because I am not using AI on this chapter.",
+          "obstacle": "My supervisor has not clarified what AI use is allowed."
+        },
+        {
+          "id": "p07",
+          "reaction": "To me, Jenni may help make a sentence clearer while keeping a term I defined.",
+          "intent": "I’m unsure whether I’d try it this week because my supervisor hasn’t clarified what AI use is allowed.",
+          "obstacle": "I might hold back because I’m not using AI to draft or revise this chapter."
+        },
+        {
+          "id": "p08",
+          "reaction": "I take this as a way to make my results sentences clearer while keeping the terms I defined.",
+          "intent": "I would try this workflow on a results sentence this week.",
+          "obstacle": "I might stop if the suggestion changes a term I defined."
+        },
+        {
+          "id": "p09",
+          "reaction": "To me, this means I can ask for clearer wording while keeping a term I defined.",
+          "intent": "I’m unsure whether I’d try it this week because I’m revising an active chapter.",
+          "obstacle": "I’d avoid putting private data into AI and would use only non-sensitive excerpts."
+        },
+        {
+          "id": "p10",
+          "reaction": "To me, Jenni could help smooth a sentence while keeping a term I defined.",
+          "intent": "I wouldn’t try it this week because I’m not using AI on my chapter until my supervisor clarifies what’s allowed.",
+          "obstacle": "My supervisor hasn’t clarified what AI use is allowed."
+        },
+        {
+          "id": "p11",
+          "reaction": "I take this as a way to make a sentence clearer without changing a term I defined.",
+          "intent": "I would try it this week on a sentence in my chapter.",
+          "obstacle": "I might hesitate if I can’t verify that the suggestion keeps my chosen term."
+        },
+        {
+          "id": "p12",
+          "reaction": "To me, this pitch means I can ask Jenni to smooth a sentence while keeping a term I defined.",
+          "intent": "I’m unsure whether I’d try it this week because I only use AI with public sources or non-sensitive excerpts.",
+          "obstacle": "I might stop if the sentence includes private research data."
+        },
+        {
+          "id": "p13",
+          "reaction": "To me, this means I can ask for a smoother sentence while keeping a term I defined.",
+          "intent": "I’m unsure whether I’d try it this week because I have only one evening to write.",
+          "obstacle": "I’d avoid sharing any private research material, so I’d use it only with public or non-sensitive text."
+        },
+        {
+          "id": "p14",
+          "reaction": "I take this to mean Jenni may help me make a sentence clearer without changing a term I defined.",
+          "intent": "I would not try it this week because I am not using AI for this chapter while I wait for my supervisor to clarify what is allowed.",
+          "obstacle": "I need my supervisor to clarify what AI use is allowed before I use it."
+        },
+        {
+          "id": "p15",
+          "reaction": "I take this as a way to make a sentence clearer without changing a term I defined.",
+          "intent": "I would try this workflow in a short writing session this week.",
+          "obstacle": "My short sessions before commuting may leave little time to review the suggestion."
+        },
+        {
+          "id": "p16",
+          "reaction": "I read this as a way to make a sentence clearer while keeping the term I defined.",
+          "intent": "I’m unsure whether I’d try it this week because I limit AI use to public sources or non-sensitive excerpts.",
+          "obstacle": "I’d need to keep any private interview material out of it."
+        },
+        {
+          "id": "p17",
+          "reaction": "To me, the pitch is about getting a clearer sentence without changing a term I defined.",
+          "intent": "I wouldn’t try it this week because I’m not using AI for this chapter while my supervisor’s rules are unclear.",
+          "obstacle": "I might be stopped by my supervisor not having clarified what AI use is allowed."
+        },
+        {
+          "id": "p18",
+          "reaction": "To me, this means I can ask Jenni to clarify a sentence while keeping a term I defined.",
+          "intent": "I would try it this week on a sentence in my chapter.",
+          "obstacle": "I only have one evening to write after my shift."
+        },
+        {
+          "id": "p19",
+          "reaction": "To me, this means I can ask for a clearer sentence without losing a term I chose.",
+          "intent": "I would try this workflow this week while revising my close readings.",
+          "obstacle": "I might hesitate if a suggestion changes the meaning of my analysis."
+        },
+        {
+          "id": "p20",
+          "reaction": "I take this as a way to make a sentence clearer while keeping the term I defined.",
+          "intent": "I’m unsure whether I’d try it this week.",
+          "obstacle": "I limit AI use to public sources or non-sensitive excerpts, so I’d need to keep my interview material out of it."
+        },
+        {
+          "id": "p21",
+          "reaction": "I take this as a prompt to protect the terms I have defined while revising for clarity.",
+          "intent": "I would not try Jenni this week.",
+          "obstacle": "I would avoid AI help on this chapter until my supervisor clarifies what is allowed."
+        },
+        {
+          "id": "p22",
+          "reaction": "I take this as a way to make my sentences clearer without changing a term I defined.",
+          "intent": "I would try it this week while revising my chapter.",
+          "obstacle": "I might stop if the suggestion changes my argument or a defined term."
+        },
+        {
+          "id": "p23",
+          "reaction": "I take this as a way to make a sentence clearer without changing a term I defined.",
+          "intent": "I’m unsure whether I’d try it this week.",
+          "obstacle": "I limit AI use to public sources or non-sensitive excerpts, so I’d need to keep my writing within that boundary."
+        },
+        {
+          "id": "p24",
+          "reaction": "To me, the pitch means I could ask for a smoother sentence while keeping a term I defined.",
+          "intent": "I would not try it this week because I avoid using AI on my dissertation until my supervisor clarifies what is allowed.",
+          "obstacle": "I do not know what AI use my supervisor allows."
+        }
+      ]
+    },
+    {
+      "id": "corrections",
+      "prompt_sha256": "04c6278a0a66cbc704ff7261696935856b74be494ef1fc995401609dfedcf322",
+      "collected_at": "2026-12-03T15:26:36+00:00",
+      "responses": [
+        {
+          "id": "p01",
+          "reaction": "To me, this is a way to get help revising a passage and keep track of what I changed for my committee.",
+          "intent": "I would try it this week if it can help with my chapter section.",
+          "obstacle": "I might not have time to learn the workflow between teaching days."
+        },
+        {
+          "id": "p02",
+          "reaction": "To me, Jenni could help me revise a passage and keep track of the change.",
+          "intent": "I’m unsure whether I’d try it this week because I have only one evening to write.",
+          "obstacle": "I might stop if the passage includes anything beyond a public source or non-sensitive excerpt."
+        },
+        {
+          "id": "p03",
+          "reaction": "To me, this pitch means using Jenni to help revise a passage and tracking the change in my own list.",
+          "intent": "I would not try it this week until I know what AI use my supervisor allows.",
+          "obstacle": "I might be stopped by my supervisor not having clarified the rules for AI help."
+        },
+        {
+          "id": "p04",
+          "reaction": "I take this as a prompt to use Jenni for a specific revision and keep my own change notes.",
+          "intent": "I would try it this week if I can fit it into a short session before my commute.",
+          "obstacle": "My short writing sessions may leave me little time to add the comment, edit, and page number to my list."
+        },
+        {
+          "id": "p05",
+          "reaction": "To me, Jenni could help me revise a passage and keep a record of the change.",
+          "intent": "I’m unsure whether I’d try it this week because I’m finishing a chapter in short writing sessions.",
+          "obstacle": "I’d want to keep any text I share within my limit of public sources or non-sensitive excerpts."
+        },
+        {
+          "id": "p06",
+          "reaction": "To me, this is a way to keep track of the edits I make after committee feedback.",
+          "intent": "I would not try it this week because I am not using AI on this chapter while my supervisor’s guidance is unclear.",
+          "obstacle": "My supervisor has not clarified what AI use is allowed."
+        },
+        {
+          "id": "p07",
+          "reaction": "To me, this is a way to track where I made committee-requested changes in my chapter.",
+          "intent": "I’m unsure about trying it this week because my supervisor hasn’t clarified what AI use is allowed.",
+          "obstacle": "I’m not using AI to revise this chapter until I know what use is allowed."
+        },
+        {
+          "id": "p08",
+          "reaction": "I’d use Jenni to help revise a passage and keep a record of what I changed for my committee.",
+          "intent": "I might try this workflow this week if I get a revision request.",
+          "obstacle": "I may not have a committee revision to make while I’m drafting my results section."
+        },
+        {
+          "id": "p09",
+          "reaction": "To me, Jenni could help me work through a passage revision and keep track of the change.",
+          "intent": "I’m unsure whether I’d try it this week.",
+          "obstacle": "I’d need to keep private data out and use only a non-sensitive excerpt."
+        },
+        {
+          "id": "p10",
+          "reaction": "To me, this is a way to get help revising a passage and keep track of what I changed.",
+          "intent": "I wouldn’t try it this week because I’m not using AI on my chapter while my supervisor’s policy is unclear.",
+          "obstacle": "I don’t know what AI use my supervisor allows."
+        },
+        {
+          "id": "p11",
+          "reaction": "This could help me revise a passage and keep track of the change.",
+          "intent": "I’m unsure whether I’d try it this week because I’m focused on finishing my chapter and outlining a manuscript.",
+          "obstacle": "My writing time is limited to a weekend block and one weekday morning."
+        },
+        {
+          "id": "p12",
+          "reaction": "To me, this means I could track where I make a committee-requested revision in Jenni.",
+          "intent": "I’m unsure whether I’d try it this week because I’m only comfortable using AI with public sources or non-sensitive excerpts.",
+          "obstacle": "I might stop if the passage includes private research data I can’t share."
+        },
+        {
+          "id": "p13",
+          "reaction": "To me, this is a way to ask Jenni about a passage and keep a record of the change my committee requested.",
+          "intent": "I’m unsure whether I’d try it this week because I only have one evening to write.",
+          "obstacle": "I might not have time after my shift, and I would only use AI with public sources or non-sensitive excerpts."
+        },
+        {
+          "id": "p14",
+          "reaction": "I take this to mean Jenni can help me work on a passage and keep a list of the changes I make.",
+          "intent": "I would not try it this week because I am not using AI for this chapter.",
+          "obstacle": "I need my supervisor to clarify what AI use is allowed before I use it."
+        },
+        {
+          "id": "p15",
+          "reaction": "To me, this means I can get help revising a passage and keep a record of what I changed for my committee.",
+          "intent": "I would try it this week in a short session before my commute.",
+          "obstacle": "I might be held back if I don’t have enough time before my commute."
+        },
+        {
+          "id": "p16",
+          "reaction": "I take this as a way to get help revising a passage and keep track of what I changed for my committee.",
+          "intent": "I’m unsure whether I’d try it this week because I’d need to know I can use it with a non-sensitive excerpt.",
+          "obstacle": "I might stop if the passage includes private interview material."
+        },
+        {
+          "id": "p17",
+          "reaction": "To me, this means getting help revising a passage and keeping a record of what I changed.",
+          "intent": "I wouldn’t try it this week because my supervisor hasn’t clarified what AI use is allowed.",
+          "obstacle": "I’m not using AI for this chapter until I know what use is allowed."
+        },
+        {
+          "id": "p18",
+          "reaction": "To me, this is a way to ask Jenni for help with a revision and keep track of what I changed and where.",
+          "intent": "I might try it this week if I have time during my one writing evening.",
+          "obstacle": "My limited time after my shift might stop me from trying it."
+        },
+        {
+          "id": "p19",
+          "reaction": "I take this as a way to get help revising a passage while keeping track of what I changed and where.",
+          "intent": "I would try it this week, if I can fit it into one of my writing afternoons.",
+          "obstacle": "I might hesitate if the help goes beyond bounded editing and starts shaping my interpretation."
+        },
+        {
+          "id": "p20",
+          "reaction": "I take this as a way to track where I made a requested revision in my chapter.",
+          "intent": "I’m unsure whether I’d try it this week because I’d need to know the passage doesn’t include private interview material.",
+          "obstacle": "I don’t share private interview material with AI."
+        },
+        {
+          "id": "p21",
+          "reaction": "To me, this pitch offers help revising a passage and keeping track of the change.",
+          "intent": "I would not try it this week because I would decline AI help with this chapter for now.",
+          "obstacle": "My supervisor has not clarified what AI use is allowed."
+        },
+        {
+          "id": "p22",
+          "reaction": "To me, this means I can ask Jenni for help with a passage and keep a record of what I changed and where.",
+          "intent": "I would try this workflow this week on a passage from my chapter.",
+          "obstacle": "I might hesitate if Jenni’s suggestions do not fit my argument."
+        },
+        {
+          "id": "p23",
+          "reaction": "To me, Jenni could help me track where I revised my chapter in response to committee feedback.",
+          "intent": "I’m unsure whether I’d try it this week because I only use AI with public sources or non-sensitive excerpts.",
+          "obstacle": "I might stop if the passage I want help with includes private archival material."
+        },
+        {
+          "id": "p24",
+          "reaction": "To me, this is a way to ask Jenni for help with a revision and keep track of what I changed.",
+          "intent": "I would not try it this week because I avoid using AI on my dissertation until my supervisor clarifies what is allowed.",
+          "obstacle": "I might be stopped by my supervisor’s unclear guidance on AI use."
+        }
+      ]
+    },
+    {
+      "id": "retrieval",
+      "prompt_sha256": "5a01f5e0d103b36d1e838172e9fa74fd81d6473c896eecf80c1a9ba71b6f82d9",
+      "collected_at": "2026-12-03T15:26:36+00:00",
+      "responses": [
+        {
+          "id": "p01",
+          "reaction": "This could help me find the paper behind a method I remember while comparing sensor reliability.",
+          "intent": "I’m unsure whether I’d try it this week.",
+          "obstacle": "I have only two hours between teaching days, and the message doesn’t say how long this workflow takes."
+        },
+        {
+          "id": "p02",
+          "reaction": "To me, this means I could use Jenni to find a public paper about a method I remember and verify it in the methods section.",
+          "intent": "I’m uncertain whether I’d try it this week because I have only one evening after my shift.",
+          "obstacle": "I’d need to keep my searches to public papers or non-sensitive excerpts."
+        },
+        {
+          "id": "p03",
+          "reaction": "To me, this is a way to find which saved paper used a method and check its methods passage.",
+          "intent": "I would not try it this week because I’m waiting to learn what AI use is allowed.",
+          "obstacle": "I don’t know whether my supervisor permits AI help with this revision."
+        },
+        {
+          "id": "p04",
+          "reaction": "This could help me find which saved paper used the battery forecasting method I remember.",
+          "intent": "I’d try it this week if I can fit it into a short session before my commute.",
+          "obstacle": "I might not have time to check the cited methods passage during that session."
+        },
+        {
+          "id": "p05",
+          "reaction": "This could help me find which public paper used a method I remember.",
+          "intent": "I might try it this week with public papers if I can fit it into a short writing session.",
+          "obstacle": "My short sessions before commuting may leave little time to check the cited passage."
+        },
+        {
+          "id": "p06",
+          "reaction": "I could use this to find which bus dispatch paper describes the method I remember.",
+          "intent": "I would not try it this week while I’m finishing my chapter.",
+          "obstacle": "I’m not using AI on this chapter until my supervisor clarifies what’s allowed."
+        },
+        {
+          "id": "p07",
+          "reaction": "I could use this to find which saved paper used a method I remember.",
+          "intent": "I’m unsure whether I’d try it this week because my supervisor hasn’t clarified what AI use is allowed.",
+          "obstacle": "I’m not using AI to draft or revise this chapter while that’s unclear."
+        },
+        {
+          "id": "p08",
+          "reaction": "To me, Jenni could help me find which saved paper describes a method I remember.",
+          "intent": "I would try this workflow this week if I need to locate a method in my saved PDFs.",
+          "obstacle": "I might not need it while drafting results from my measurements this week."
+        },
+        {
+          "id": "p09",
+          "reaction": "I read this as a way to find which saved paper used a method and check its methods passage.",
+          "intent": "I’m unsure whether I’d try it this week because I only use AI with public sources or non-sensitive excerpts.",
+          "obstacle": "I’d need to make sure the PDFs or excerpts I use fit that limit."
+        },
+        {
+          "id": "p10",
+          "reaction": "I see Jenni as a way to find which saved paper used a method and check the passage myself.",
+          "intent": "I wouldn’t try it this week because I’m not using AI on my chapter while my supervisor’s guidance is unclear.",
+          "obstacle": "I’m unsure what AI use my supervisor allows."
+        },
+        {
+          "id": "p11",
+          "reaction": "This could help me find the paper behind a method I remember in the PDFs I saved.",
+          "intent": "I would try this workflow this week if I have a method to look up.",
+          "obstacle": "I might not have a specific method in mind, and I would need to check the cited paper myself."
+        },
+        {
+          "id": "p12",
+          "reaction": "I could use this to find which saved paper describes the method I remember.",
+          "intent": "I’m unsure whether I’d try it this week because I’d need to check that the PDFs are public or safe to share.",
+          "obstacle": "I might stop if the PDFs include private research material."
+        },
+        {
+          "id": "p13",
+          "reaction": "I see this as a way to find which saved paper used a method and check its methods passage.",
+          "intent": "I would try it this week if my saved PDFs are public sources or non-sensitive excerpts.",
+          "obstacle": "I might not have time beyond my one evening after a shift."
+        },
+        {
+          "id": "p14",
+          "reaction": "I take this as a way to find which paper used a method by asking across PDFs I saved and checking the cited passage.",
+          "intent": "I would not try it this week because I am not using AI for this chapter.",
+          "obstacle": "My supervisor has not clarified what AI use is allowed, so I am holding off."
+        },
+        {
+          "id": "p15",
+          "reaction": "I could use Jenni to find which saved paper describes the method, then check its methods passage.",
+          "intent": "I’m unsure whether I’d try it this week.",
+          "obstacle": "I might not have enough time in my short writing sessions before my commute."
+        },
+        {
+          "id": "p16",
+          "reaction": "I see this as a way to find which saved paper used a method and check its methods passage.",
+          "intent": "I might try it this week if the PDFs are public and it helps with my chapter revision.",
+          "obstacle": "I may not have time during my two hours, and I would not use it with private interview material."
+        },
+        {
+          "id": "p17",
+          "reaction": "To me, this is a way to find which saved paper used a method and check the passage before citing it.",
+          "intent": "I would not try it this week because I’m not using AI for this chapter.",
+          "obstacle": "My supervisor hasn’t clarified what AI use is allowed."
+        },
+        {
+          "id": "p18",
+          "reaction": "This could help me find which paper used a method I remember while I finish my chapter.",
+          "intent": "I’m unsure whether I’d try it this week because I have only one evening after my shift.",
+          "obstacle": "My limited writing time might keep me from trying another workflow."
+        },
+        {
+          "id": "p19",
+          "reaction": "I read this as a way to find which paper used a method by asking about PDFs I already saved, then checking the cited passage.",
+          "intent": "I’m unsure whether I’d try it this week because I’m focused on revising close readings.",
+          "obstacle": "My two writing afternoons are already set aside for revising the chapter."
+        },
+        {
+          "id": "p20",
+          "reaction": "I see this as a way to find the methods paper I remember in PDFs I have saved.",
+          "intent": "I might try it this week with public-source PDFs, but I’m unsure whether it would help with this chapter revision.",
+          "obstacle": "I would stop if using it meant sharing private interview material."
+        },
+        {
+          "id": "p21",
+          "reaction": "To me, this is a way to find which saved paper used a method by checking its methods passage.",
+          "intent": "I would not try it this week because I am declining AI help with this chapter for now.",
+          "obstacle": "I do not know what AI use my supervisor allows."
+        },
+        {
+          "id": "p22",
+          "reaction": "I see this as a way to find which saved paper used a method I remember.",
+          "intent": "I’m unsure whether I’d try it this week.",
+          "obstacle": "I’m focused on clarifying how the annotations shape the reader’s interpretation of the music."
+        },
+        {
+          "id": "p23",
+          "reaction": "This could help me find which saved paper describes the method.",
+          "intent": "I would try it this week using public sources or non-sensitive excerpts.",
+          "obstacle": "I might hesitate if the PDFs include private archival material."
+        },
+        {
+          "id": "p24",
+          "reaction": "To me, this could help find which saved paper describes a method, then let me check the passage myself.",
+          "intent": "I would not try it this week because I avoid using AI on my dissertation while my supervisor’s rules are unclear.",
+          "obstacle": "I’m unsure what AI use my supervisor allows."
+        }
+      ]
+    },
+    {
+      "id": "outline",
+      "prompt_sha256": "6f585e6a5c92f0de3e5c49528f7fb5000d23130aa5a31edacd7d5258ee971208",
+      "collected_at": "2026-12-03T15:26:36+00:00",
+      "responses": [
+        {
+          "id": "p01",
+          "reaction": "To me, this means I could see how my sensor comparison section fits together and spot where a section comes too late.",
+          "intent": "I would try it this week during my two hours between teaching days.",
+          "obstacle": "I might stop if the one-line outline doesn’t help me judge the argument and organization my advisor comments on."
+        },
+        {
+          "id": "p02",
+          "reaction": "I take this as a way to spot where my chapter’s argument needs a clearer order.",
+          "intent": "I’m unsure whether I’d try it this week because I have only one evening to write.",
+          "obstacle": "I might hold back if using my chapter text goes beyond public sources or non-sensitive excerpts."
+        },
+        {
+          "id": "p03",
+          "reaction": "To me, this means I could see how my chapter’s argument is laid out and move a section that comes too late.",
+          "intent": "I would not try it this week until I know what AI use my supervisor allows.",
+          "obstacle": "I might be stopped by my supervisor’s unclear rules on AI use."
+        },
+        {
+          "id": "p04",
+          "reaction": "I take this as a way to see how my chapter’s argument is organized and spot a section that comes too late.",
+          "intent": "I’m unsure whether I’d try it this week because my writing time is limited to short sessions before my commute.",
+          "obstacle": "My short writing sessions before my commute might not leave time to try this workflow."
+        },
+        {
+          "id": "p05",
+          "reaction": "I see this as a quick way to check whether my chapter’s argument is in the right order.",
+          "intent": "I’m unsure whether I’d try it this week because I’m finishing the chapter in short writing sessions.",
+          "obstacle": "I’d avoid putting sensitive chapter material into AI and would use only non-sensitive excerpts."
+        },
+        {
+          "id": "p06",
+          "reaction": "To me, this sounds like a way to see whether my chapter’s sections make a clear argument.",
+          "intent": "I would not try it this week because I am not using AI on this chapter until my supervisor clarifies what is allowed.",
+          "obstacle": "I am unsure whether using Jenni is allowed for this chapter."
+        },
+        {
+          "id": "p07",
+          "reaction": "I take this as a way to see whether my chapter’s argument is in the right order.",
+          "intent": "I’m unsure whether I’d try it this week while my supervisor’s AI guidance is unclear.",
+          "obstacle": "I might hold back because I don’t know what AI use my supervisor allows."
+        },
+        {
+          "id": "p08",
+          "reaction": "I take this as a way to see the shape of my chapter and spot a section that comes too late.",
+          "intent": "I would try it this week if it can help me review my draft results section.",
+          "obstacle": "I might not have time between meetings to try it."
+        },
+        {
+          "id": "p09",
+          "reaction": "I take this as a quick way to see whether my chapter’s argument is in the right order.",
+          "intent": "I’m unsure whether I’d try it this week.",
+          "obstacle": "I need to know I can use it without sharing private field data."
+        },
+        {
+          "id": "p10",
+          "reaction": "I see this as a way to spot where my chapter’s argument needs a clearer structure.",
+          "intent": "I would not try it this week while my supervisor’s AI guidance is unclear.",
+          "obstacle": "I’m not using AI on this chapter until I know what use is allowed."
+        },
+        {
+          "id": "p11",
+          "reaction": "I’d use this to see whether my chapter’s argument flows before I shape it into a manuscript.",
+          "intent": "I’d try it this week if I have time in my weekday writing block.",
+          "obstacle": "I may not have time alongside finishing the chapter and checking my sources."
+        },
+        {
+          "id": "p12",
+          "reaction": "I take this as a way to see the shape of my chapter and spot a section that comes too late.",
+          "intent": "I would try it this week using only a non-sensitive excerpt.",
+          "obstacle": "I might stop if the workflow requires sharing private research data."
+        },
+        {
+          "id": "p13",
+          "reaction": "I take this as a way to see the argument’s structure and spot a section that comes too late.",
+          "intent": "I’m unsure whether I’d try it this week.",
+          "obstacle": "I only have one evening to write, and I limit AI use to public sources or non-sensitive excerpts."
+        },
+        {
+          "id": "p14",
+          "reaction": "I take this to mean Jenni could help me see how my chapter’s argument is organized and what needs moving.",
+          "intent": "I’m unsure whether I’d try it this week because my supervisor hasn’t clarified what AI use is allowed.",
+          "obstacle": "I’m not using AI for this chapter until I know what my supervisor allows."
+        },
+        {
+          "id": "p15",
+          "reaction": "To me, this could help me see whether my chapter’s argument and sections are in the right order.",
+          "intent": "I would try it this week if I can fit it into a short session before my commute.",
+          "obstacle": "My short writing sessions might not leave enough time to use it."
+        },
+        {
+          "id": "p16",
+          "reaction": "I take this as a way to see whether my chapter’s sections support its argument and whether their order needs work.",
+          "intent": "I’m unsure whether I’d try it this week because I’d need to know what text I can safely share with Jenni.",
+          "obstacle": "I limit AI use to public sources or non-sensitive excerpts, so I might not use it on my active chapter."
+        },
+        {
+          "id": "p17",
+          "reaction": "I take this as a way to see the shape of my argument and spot a section that comes too late.",
+          "intent": "I’m not sure I’d try it this week because I’m not using AI for this chapter.",
+          "obstacle": "My supervisor hasn’t clarified what AI use is allowed."
+        },
+        {
+          "id": "p18",
+          "reaction": "I take this as a quick way to see whether my chapter’s argument is in the right order.",
+          "intent": "I’m unsure whether I’d try it this week because I only have one evening to write.",
+          "obstacle": "I might spend my limited writing time finishing the chapter and using my adviser’s comments instead."
+        },
+        {
+          "id": "p19",
+          "reaction": "To me, this could help me see how my chapter’s sections fit together and spot one that comes too late.",
+          "intent": "I would try it this week, probably on one of my two writing afternoons.",
+          "obstacle": "I might hesitate if the outline misses the close readings or the links between my claims and sources."
+        },
+        {
+          "id": "p20",
+          "reaction": "I take this to mean Jenni could help me see how my chapter’s argument is arranged.",
+          "intent": "I’m unsure whether I’d try it this week because my interview material is private.",
+          "obstacle": "I don’t share private interview material with AI."
+        },
+        {
+          "id": "p21",
+          "reaction": "To me, this pitch is about seeing how my sections support my argument and what may need moving.",
+          "intent": "I would not try it this week because I would decline AI help with this chapter for now.",
+          "obstacle": "I do not know what AI use my supervisor allows."
+        },
+        {
+          "id": "p22",
+          "reaction": "To me, this could help me see whether my chapter’s sections support my point about how annotations shape a reader’s interpretation of the music.",
+          "intent": "I would try this workflow this week.",
+          "obstacle": "I might hesitate if Jenni’s one-line descriptions miss what the annotations mean in context."
+        },
+        {
+          "id": "p23",
+          "reaction": "To me, this means I could spot where my chapter’s argument needs a structural move.",
+          "intent": "I would try it this week using only a non-sensitive excerpt.",
+          "obstacle": "I might stop if the chapter material I need to assess includes private archival content."
+        },
+        {
+          "id": "p24",
+          "reaction": "To me, this means I could see my chapter’s argument and structure more clearly.",
+          "intent": "I’m unsure whether I’d try it this week because I avoid using AI on my dissertation until my supervisor clarifies what’s allowed.",
+          "obstacle": "I might stop because my supervisor hasn’t clarified what AI use is allowed."
+        }
+      ]
+    },
+    {
+      "id": "gap",
+      "prompt_sha256": "6f29617d36691627ad1c5ae7d5a5dba385243da93124f169e00913747d01e431",
+      "collected_at": "2026-12-03T15:26:36+00:00",
+      "responses": [
+        {
+          "id": "p01",
+          "reaction": "To me, this means using Jenni to spot a missing detail in my sensor reliability sources and narrow my search.",
+          "intent": "I’m unsure whether I’d try it this week.",
+          "obstacle": "I have only two hours between teaching days, and my advisor focuses on my draft’s argument and organization."
+        },
+        {
+          "id": "p02",
+          "reaction": "To me, this means I could use public papers to pinpoint what my chapter still needs and focus my search on evaluating interface cues.",
+          "intent": "I would try it this week using public sources.",
+          "obstacle": "I have only one evening after my shift, so I may not have time to fit in a new workflow."
+        },
+        {
+          "id": "p03",
+          "reaction": "To me, this pitch is about finding a missing detail before I search for more papers.",
+          "intent": "I would not try Jenni this week because I would wait until I know what AI use is allowed.",
+          "obstacle": "I might be stopped by my supervisor not having clarified the rules for AI use."
+        },
+        {
+          "id": "p04",
+          "reaction": "I take this as a prompt to find a gap in my battery studies before I keep collecting papers.",
+          "intent": "I’m unsure whether I’d try Jenni this week because I’m focused on revising from my adviser’s feedback.",
+          "obstacle": "My short writing sessions before my commute may leave little time to try a new workflow."
+        },
+        {
+          "id": "p05",
+          "reaction": "To me, this means identifying what my public papers still don’t tell me before I search for more.",
+          "intent": "I’m unsure whether I’d try it this week because I’m finishing my chapter in short sessions.",
+          "obstacle": "I might stop if using it means sharing anything beyond public sources or non-sensitive excerpts."
+        },
+        {
+          "id": "p06",
+          "reaction": "To me, this pitch means using Jenni to find a missing detail across my sources and narrow my search question about bus dispatch.",
+          "intent": "I would not try it this week because I am not using AI on this chapter until my supervisor clarifies what is allowed.",
+          "obstacle": "My supervisor has not clarified what AI use is allowed."
+        },
+        {
+          "id": "p07",
+          "reaction": "I take this as a prompt to spot what my sources are missing before I search for more papers.",
+          "intent": "I’m unsure whether I’d try it this week because my supervisor hasn’t clarified what AI use is allowed.",
+          "obstacle": "I’m holding off on AI for this chapter until I know what use is allowed."
+        },
+        {
+          "id": "p08",
+          "reaction": "To me, this means I could use Jenni to spot a missing detail across papers before narrowing my search.",
+          "intent": "I’m uncertain whether I’d try it this week because I’m drafting results and need to keep claims tied to my measurements.",
+          "obstacle": "My adviser checks whether each claim follows from the measurements, so I’d need to keep that interpretation my own."
+        },
+        {
+          "id": "p09",
+          "reaction": "To me, this means using Jenni to spot a missing detail in published sources and sharpen my search question.",
+          "intent": "I’m unsure whether I’d try it this week; I’m revising my analysis chapter and have only two writing afternoons.",
+          "obstacle": "I’d avoid putting private field data into it and would use only public sources or non-sensitive excerpts."
+        },
+        {
+          "id": "p10",
+          "reaction": "I take this as a prompt to find what my sources are missing before I keep searching.",
+          "intent": "I wouldn’t try Jenni this week because I’m not using AI on my chapter while my supervisor’s rules are unclear.",
+          "obstacle": "I need my supervisor to clarify what AI use is allowed before I use it on the chapter."
+        },
+        {
+          "id": "p11",
+          "reaction": "To me, this means using Jenni to spot a missing detail before I search for more papers.",
+          "intent": "I’m unsure whether I’d try it this week because I’m finishing my chapter and outlining a manuscript.",
+          "obstacle": "I’d need to verify any details Jenni finds against my sources in both languages."
+        },
+        {
+          "id": "p12",
+          "reaction": "To me, this means using Jenni to spot a gap in published sources and sharpen my next search question.",
+          "intent": "I might try it this week if I can use public sources while finishing my chapter.",
+          "obstacle": "I would stop if the workflow required sharing private research data."
+        },
+        {
+          "id": "p13",
+          "reaction": "To me, this means I could use Jenni to spot a missing detail in public sources and focus my chapter search.",
+          "intent": "I’m unsure whether I’d try it this week; I have one evening after my shift.",
+          "obstacle": "I might hold back if the workflow needs private research material."
+        },
+        {
+          "id": "p14",
+          "reaction": "I take this as a way to find what my counselor-workload section still needs before I search for more papers.",
+          "intent": "I would not try it this week because my supervisor has not clarified whether AI use is allowed.",
+          "obstacle": "I am not using AI for this chapter until I know what my supervisor permits."
+        },
+        {
+          "id": "p15",
+          "reaction": "To me, this means using Jenni to spot a missing detail across my sources and narrow my search for the chapter.",
+          "intent": "I’m unsure whether I’d try it this week because my writing time is limited to short sessions before my commute.",
+          "obstacle": "My short writing sessions before my commute might make it hard to fit in."
+        },
+        {
+          "id": "p16",
+          "reaction": "To me, this pitch means using Jenni to spot a missing detail in public sources and sharpen my search question.",
+          "intent": "I’m unsure whether I’d try it this week because I have only two hours to revise my chapter.",
+          "obstacle": "I might hold back if using Jenni would involve sharing anything beyond public sources or non-sensitive excerpts."
+        },
+        {
+          "id": "p17",
+          "reaction": "To me, this pitch means finding a gap across my sources before I collect more papers.",
+          "intent": "I wouldn’t try it this week because I’m not using AI for this chapter.",
+          "obstacle": "I’m unsure what AI use my supervisor allows."
+        },
+        {
+          "id": "p18",
+          "reaction": "I take this as a prompt to find a missing detail in my sources before I keep searching for papers.",
+          "intent": "I would try this workflow this week if it helps me narrow a search question for my chapter.",
+          "obstacle": "I have only one evening after my shift, so I may not have time to add a new workflow."
+        },
+        {
+          "id": "p19",
+          "reaction": "I take this as a prompt to find what my close readings still need before I search for more criticism.",
+          "intent": "I’m unsure whether I’d try Jenni this week because I’m focused on revising the poems’ close readings.",
+          "obstacle": "I’d want to check that the source notes keep each claim tied to the right passage."
+        },
+        {
+          "id": "p20",
+          "reaction": "To me, this means I could use Jenni to spot a missing detail in public sources and sharpen my search for the chapter.",
+          "intent": "I might try it this week with public sources while revising my section.",
+          "obstacle": "I would not use it with private interview material, and I may want to focus on my adviser’s comments."
+        },
+        {
+          "id": "p21",
+          "reaction": "To me, this pitch is about finding a gap in my sources before I keep searching.",
+          "intent": "I would not try Jenni this week because I would decline AI help with this chapter for now.",
+          "obstacle": "I might be stopped by my supervisor not having clarified what AI use is allowed."
+        },
+        {
+          "id": "p22",
+          "reaction": "To me, this pitch means using Jenni to find a missing detail across my sources and narrow my search about how annotations shape musical interpretation.",
+          "intent": "I would try it this week if it helps me clarify that point in my chapter.",
+          "obstacle": "I might stop if the suggestions do not fit my argument."
+        },
+        {
+          "id": "p23",
+          "reaction": "To me, this means I could use Jenni to spot a missing detail across public archival sources and sharpen my search question.",
+          "intent": "I would try it this week with public sources.",
+          "obstacle": "I might stop if the sources require sharing private archival material."
+        },
+        {
+          "id": "p24",
+          "reaction": "To me, this pitch means using Jenni to spot a missing detail across sources and sharpen my search question.",
+          "intent": "I’m unsure whether I’d try it this week because I avoid using AI on my dissertation until my supervisor clarifies what’s allowed.",
+          "obstacle": "My supervisor hasn’t clarified what AI use is allowed, so I avoid using it on my dissertation."
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "prompt_sha256": "613ab5b709c42980aa21b393c5085286b381f0e04ae58ea99ddada92d63f1739",
+      "collected_at": "2026-12-03T15:26:36+00:00",
+      "responses": [
+        {
+          "id": "p01",
+          "reaction": "To me, this is a way to turn a repeated result into a sentence about why sensor reliability matters.",
+          "intent": "I would try this workflow this week while drafting my chapter section.",
+          "obstacle": "I might stop if I can’t fit it into my two hours between teaching days."
+        },
+        {
+          "id": "p02",
+          "reaction": "To me, Jenni could help me explain why a reported result matters without repeating it.",
+          "intent": "I’m unsure whether I’d try it this week because I have only one evening to write.",
+          "obstacle": "I might stop if the passage includes anything beyond public sources or non-sensitive excerpts."
+        },
+        {
+          "id": "p03",
+          "reaction": "To me, this means I could use my reported results to explain why they matter in the Discussion.",
+          "intent": "I would not try it this week because I’m waiting to learn what AI use is allowed.",
+          "obstacle": "My supervisor hasn’t clarified the rules, so I’d avoid AI help with this revision."
+        },
+        {
+          "id": "p04",
+          "reaction": "I take this as a prompt to explain why a battery lifetime result matters instead of repeating it.",
+          "intent": "I might try this workflow this week if I have time in a short session before my commute.",
+          "obstacle": "My short writing sessions may not leave time to try it."
+        },
+        {
+          "id": "p05",
+          "reaction": "I take this as a prompt to explain why my findings matter instead of repeating them.",
+          "intent": "I’m unsure whether I’d try Jenni this week because I only use AI with public sources or non-sensitive excerpts.",
+          "obstacle": "I’d need to make sure the passage I use doesn’t include sensitive material."
+        },
+        {
+          "id": "p06",
+          "reaction": "To me, this is a way to make my Discussion explain why my bus dispatch results matter.",
+          "intent": "I would not try it this week because I am not using AI on this chapter.",
+          "obstacle": "I do not know what AI use my supervisor allows."
+        },
+        {
+          "id": "p07",
+          "reaction": "To me, this means Jenni could help me explain why my temperature results matter in the Discussion.",
+          "intent": "I’m unsure whether I’d try it this week because my supervisor hasn’t clarified what AI use is allowed.",
+          "obstacle": "I’m not using AI to draft or revise this chapter until I know what’s allowed."
+        },
+        {
+          "id": "p08",
+          "reaction": "To me, this pitch is about using Jenni to explain why a reported result matters when my Discussion repeats it.",
+          "intent": "I’m unsure whether I’d try it this week because I’m drafting Results, not Discussion.",
+          "obstacle": "I might not have a Discussion passage to work on this week."
+        },
+        {
+          "id": "p09",
+          "reaction": "I take this as a prompt to explain why my river sediment results matter instead of repeating them.",
+          "intent": "I’m unsure whether I’d try it this week because I only use AI with public sources or non-sensitive excerpts.",
+          "obstacle": "I’d need to keep private data out and make sure the passage I use is a non-sensitive excerpt."
+        },
+        {
+          "id": "p10",
+          "reaction": "I take this as a prompt to explain why my pollinator observations matter instead of repeating them.",
+          "intent": "I would not try it this week because my supervisor has not clarified whether AI is allowed, and I’m not using AI on this chapter.",
+          "obstacle": "I could be stopped by the uncertainty about what AI use my supervisor allows."
+        },
+        {
+          "id": "p11",
+          "reaction": "I take this as a prompt to explain why a result about flow through porous materials matters instead of repeating it.",
+          "intent": "I would try this workflow this week while finishing my chapter.",
+          "obstacle": "I would need to check that Jenni’s suggested question fits my adviser’s feedback and the sources behind my claims."
+        },
+        {
+          "id": "p12",
+          "reaction": "I take this as a prompt to explain why my result matters instead of repeating it in the Discussion.",
+          "intent": "I would try this workflow this week using only a non-sensitive excerpt.",
+          "obstacle": "I might hesitate if the passage includes private research data I cannot share."
+        },
+        {
+          "id": "p13",
+          "reaction": "I take this as a prompt to explain why a reported result matters in my discussion.",
+          "intent": "I’m unsure whether I’d try it this week because I use AI only with public sources or non-sensitive excerpts.",
+          "obstacle": "I would not use it with private research material."
+        },
+        {
+          "id": "p14",
+          "reaction": "To me, this pitch is about making my Discussion explain why a reported result matters.",
+          "intent": "I’m unsure whether I’d try it this week because my supervisor hasn’t clarified what AI use is allowed.",
+          "obstacle": "I’m not using AI for this chapter until I know what use is allowed."
+        },
+        {
+          "id": "p15",
+          "reaction": "To me, Jenni could help me explain why a reported result about rent increases matters.",
+          "intent": "I would try this workflow in a short session before my commute this week.",
+          "obstacle": "I might stop if I can’t check that the sentence fits my adviser’s feedback and the evidence in my notes."
+        },
+        {
+          "id": "p16",
+          "reaction": "I take this as a prompt to explain why my reported results matter in the Discussion.",
+          "intent": "I’m unsure whether I’d try it this week because I need to know what text I’d be sharing with Jenni.",
+          "obstacle": "I limit AI use to public sources or non-sensitive excerpts and won’t share private interview material."
+        },
+        {
+          "id": "p17",
+          "reaction": "I take this to mean Jenni could help me make the Discussion explain why a result matters instead of repeating it.",
+          "intent": "I would not try it this week because I’m not using AI for this chapter.",
+          "obstacle": "I need my supervisor to clarify what AI use is allowed before I use it."
+        },
+        {
+          "id": "p18",
+          "reaction": "I take this as a prompt to explain why a repeated result matters in my Discussion.",
+          "intent": "I might try this workflow this week if I have time during my one writing evening.",
+          "obstacle": "I have only one evening after my shift to finish the chapter and outline the manuscript."
+        },
+        {
+          "id": "p19",
+          "reaction": "I take this as a prompt to make my close readings explain why a result matters.",
+          "intent": "I might try this workflow this week if one of my discussion passages repeats a result.",
+          "obstacle": "I may not have a passage that repeats a result while I revise my close readings."
+        },
+        {
+          "id": "p20",
+          "reaction": "This could help me explain why a reported result matters in my chapter.",
+          "intent": "I’m unsure whether I’d try Jenni this week; I’d consider it for a non-sensitive excerpt.",
+          "obstacle": "I won’t share private interview material with AI."
+        },
+        {
+          "id": "p21",
+          "reaction": "I take this as a prompt to explain what the labels mean, not repeat what they show.",
+          "intent": "I would not try this workflow this week.",
+          "obstacle": "I would avoid AI help on this chapter until my supervisor clarifies what is allowed."
+        },
+        {
+          "id": "p22",
+          "reaction": "To me, this means I could use Jenni to help clarify why the score annotations matter to a reader’s interpretation of the music.",
+          "intent": "I would try this workflow this week, using it to shape one sentence after checking the marked scores and editions I’m comparing.",
+          "obstacle": "I might hesitate if Jenni’s suggestion doesn’t fit my argument, since I decide which changes to use."
+        },
+        {
+          "id": "p23",
+          "reaction": "To me, this is a prompt to explain why an archival result matters instead of repeating it in my Discussion.",
+          "intent": "I would try this workflow this week using only a public source or non-sensitive excerpt.",
+          "obstacle": "I might hesitate if the passage relies on private archival material I can’t share."
+        },
+        {
+          "id": "p24",
+          "reaction": "I take this as a prompt to explain why a result matters instead of repeating it.",
+          "intent": "I would not try Jenni this week because I avoid using AI on my dissertation until my supervisor clarifies what is allowed.",
+          "obstacle": "My supervisor has not clarified what AI use is allowed."
+        }
+      ]
+    },
+    {
+      "id": "citation",
+      "prompt_sha256": "7b9d95bf40a8656fa024defad3236edbee73573bc43266e0a339e49511c16eb5",
+      "collected_at": "2026-12-03T15:26:36+00:00",
+      "responses": [
+        {
+          "id": "p01",
+          "reaction": "This could help me add citations while I compare sensor reliability and keep my place in the chapter draft.",
+          "intent": "I would try this workflow this week if my source is already in my library.",
+          "obstacle": "I might not try it if the paper I need is not already in my library."
+        },
+        {
+          "id": "p02",
+          "reaction": "To me, this means I can add citations from papers in my library without losing my place in the chapter draft.",
+          "intent": "I would try it this week if my sources are public papers.",
+          "obstacle": "I might hesitate if using it requires sharing private research data."
+        },
+        {
+          "id": "p03",
+          "reaction": "To me, this is a way to add a citation from a paper already in my library without losing my place in the chapter.",
+          "intent": "I would not try it this week because I do not know what AI use my supervisor allows.",
+          "obstacle": "I would need my supervisor to clarify the rules before I used Jenni for this revision."
+        },
+        {
+          "id": "p04",
+          "reaction": "To me, this means I can add a citation from a paper already in my library without losing my place in the chapter.",
+          "intent": "I would try it this week if a short writing session gives me time to open Jenni and pick a paper.",
+          "obstacle": "My short sessions before commuting might leave too little time to try the workflow."
+        },
+        {
+          "id": "p05",
+          "reaction": "This could help me add citations from public papers without losing my place in the chapter.",
+          "intent": "I’m unsure whether I’d try it this week because I’m finishing the chapter in short sessions.",
+          "obstacle": "My short writing sessions before my commute may leave me little time to try a new workflow."
+        },
+        {
+          "id": "p06",
+          "reaction": "To me, this could make adding a citation from a paper already in my library quicker while I keep writing my chapter.",
+          "intent": "I would not try it this week because I am not using AI on this chapter.",
+          "obstacle": "I am unsure what AI use my supervisor allows."
+        },
+        {
+          "id": "p07",
+          "reaction": "To me, this could make it easier to cite a paper without losing my place in the chapter.",
+          "intent": "I’m unsure whether I’d try it this week because my supervisor hasn’t clarified what AI use is allowed.",
+          "obstacle": "I’m not using AI for this chapter until I know what use is allowed."
+        },
+        {
+          "id": "p08",
+          "reaction": "To me, this could help me add citations from papers in my library without losing my place in the results draft.",
+          "intent": "I would try it this week if I can fit it into one of my writing afternoons.",
+          "obstacle": "I might skip it if setting it up takes time away from checking that each claim follows from my measurements."
+        },
+        {
+          "id": "p09",
+          "reaction": "To me, this could make it easier to cite a published paper without losing my place while revising.",
+          "intent": "I would try it this week if the paper is already in my library and I can keep private data out.",
+          "obstacle": "I might hesitate if using it means putting private field data into the tool."
+        },
+        {
+          "id": "p10",
+          "reaction": "To me, this could make adding citations easier while I revise my chapter.",
+          "intent": "I wouldn’t try it this week because my supervisor hasn’t clarified whether AI use is allowed.",
+          "obstacle": "I need to check each citation against the original source, and I’m not using AI on this chapter."
+        },
+        {
+          "id": "p11",
+          "reaction": "This could help me add citations without losing my place while I finish the chapter.",
+          "intent": "I might try it this week if the paper is already in my library.",
+          "obstacle": "I need to check each citation against the source and my notes."
+        },
+        {
+          "id": "p12",
+          "reaction": "I take this to mean I can cite a paper from my library without losing my place in my draft.",
+          "intent": "I would try it this week while finishing my chapter.",
+          "obstacle": "I might hesitate if using it requires sharing private research data."
+        },
+        {
+          "id": "p13",
+          "reaction": "To me, this sounds like a way to cite a paper from my library without losing my place in the chapter draft.",
+          "intent": "I’m unsure whether I’d try it this week.",
+          "obstacle": "I’d want to know whether the workflow fits my source notes and AI limits before using it on my chapter."
+        },
+        {
+          "id": "p14",
+          "reaction": "To me, this pitch means I could add a citation from my library without losing my place in the draft.",
+          "intent": "I would not try it this week because I am not using AI for this chapter.",
+          "obstacle": "My supervisor has not clarified what AI use is allowed."
+        },
+        {
+          "id": "p15",
+          "reaction": "To me, this could make it easier to add citations while I revise my chapter in short writing sessions.",
+          "intent": "I’m unsure whether I’d try it this week because I already track where each claim comes from in my notes.",
+          "obstacle": "I might hesitate if choosing a paper and inserting its citation takes time away from clarifying my claims."
+        },
+        {
+          "id": "p16",
+          "reaction": "To me, this could help me add citations from sources already in my library without losing my place in the chapter.",
+          "intent": "I’m unsure whether I’d try it this week because I’m focused on revising my argument and structure from my adviser’s comments.",
+          "obstacle": "I’d need to check each citation against the original source, and I only have two hours to write."
+        },
+        {
+          "id": "p17",
+          "reaction": "To me, this could make citing sources easier while I work on my chapter.",
+          "intent": "I’m unsure whether I’d try it this week because my supervisor hasn’t clarified what AI use is allowed.",
+          "obstacle": "I’m not using AI for this chapter until I know what use is allowed."
+        },
+        {
+          "id": "p18",
+          "reaction": "This could help me add a citation without losing my place while I finish the chapter.",
+          "intent": "I would try it this week if I have time during my one writing evening.",
+          "obstacle": "My one evening after work is limited, and I may need to focus on revising my adviser’s comments."
+        },
+        {
+          "id": "p19",
+          "reaction": "This could help me add citations without losing my place while revising my close readings.",
+          "intent": "I might try it this week if I have time on one of my writing afternoons.",
+          "obstacle": "My limited writing time between meetings might keep me from trying a new workflow."
+        },
+        {
+          "id": "p20",
+          "reaction": "To me, this could make adding citations to my chapter easier while I keep writing.",
+          "intent": "I would try it this week with public sources.",
+          "obstacle": "I might hesitate if I can’t keep private interview material out of the workflow."
+        },
+        {
+          "id": "p21",
+          "reaction": "To me, this pitch is about adding a citation from a paper already in my library without losing my place in the draft.",
+          "intent": "I would not try it this week because I am avoiding AI help with this chapter until my supervisor clarifies what is allowed.",
+          "obstacle": "I do not know what AI use my supervisor allows, so I would rather stick with my current source workflow."
+        },
+        {
+          "id": "p22",
+          "reaction": "This could help me add citations from papers already in my library without losing my place while revising.",
+          "intent": "I would try it this week while revising my chapter.",
+          "obstacle": "I might hesitate if choosing a paper in Jenni interrupts my comparison of marked scores and published editions."
+        },
+        {
+          "id": "p23",
+          "reaction": "This could help me add citations from papers in my library without losing my place in the chapter.",
+          "intent": "I’m unsure whether I’d try it this week while finishing the chapter.",
+          "obstacle": "I need to know whether the sources fit my archival work, and I won’t share private archival material."
+        },
+        {
+          "id": "p24",
+          "reaction": "To me, this sounds like a quicker way to add a citation while I work on my chapter.",
+          "intent": "I’m unsure about trying it this week because my supervisor hasn’t clarified what AI use is allowed, and I avoid using AI on my dissertation.",
+          "obstacle": "I may hold back because I compare sources in two languages and don’t know whether using this tool fits my supervisor’s guidance."
+        }
+      ]
+    },
+    {
+      "id": "generic",
+      "prompt_sha256": "a052ab1a38fbfda5a1030476820f5b502c9567a4b790f95554ada7b37966fb77",
+      "collected_at": "2026-12-03T15:26:36+00:00",
+      "responses": [
+        {
+          "id": "p01",
+          "reaction": "To me, Jenni sounds like one editor with writing tools for my sensor reliability chapter.",
+          "intent": "I would try it this week while drafting my comparison section.",
+          "obstacle": "I might hesitate if it goes beyond the editing and reading support I’m permitted to use."
+        },
+        {
+          "id": "p02",
+          "reaction": "To me, Jenni sounds like one place to use writing tools while I draft my chapter.",
+          "intent": "I might try it this week if I can use it with public research papers.",
+          "obstacle": "I only have one evening to write, and I limit AI use to public sources or non-sensitive excerpts."
+        },
+        {
+          "id": "p03",
+          "reaction": "To me, this is a pitch for writing tools in one editor, but it does not say what they do.",
+          "intent": "I would not try it this week because I would wait to learn what AI use is allowed.",
+          "obstacle": "I might be stopped by my supervisor’s unclear guidance on AI use."
+        },
+        {
+          "id": "p04",
+          "reaction": "I take this as an invitation to try Jenni’s writing tools in one editor for my dissertation revisions.",
+          "intent": "I might try it this week, but I’m not sure yet.",
+          "obstacle": "I have only short writing sessions before my commute, and I need to keep my revisions guided by my adviser’s feedback."
+        },
+        {
+          "id": "p05",
+          "reaction": "I read this as an invitation to try Jenni’s writing tools in one editor for my chapter work.",
+          "intent": "I’m unsure whether I’d try it this week because I’m finishing a chapter in short sessions before my commute.",
+          "obstacle": "I’d need to keep any AI use to public sources or non-sensitive excerpts."
+        },
+        {
+          "id": "p06",
+          "reaction": "I take this as an invitation to try Jenni’s writing tools in one editor for my bus-dispatch chapter.",
+          "intent": "I would not try it this week because my supervisor has not clarified whether AI use is allowed.",
+          "obstacle": "I am avoiding AI on this chapter until I know what use is permitted."
+        },
+        {
+          "id": "p07",
+          "reaction": "To me, this sounds like a set of writing tools in one editor, but the pitch doesn’t say what they do.",
+          "intent": "I wouldn’t try it this week because I’m not using AI on this chapter while my supervisor’s rules are unclear.",
+          "obstacle": "I don’t know what AI use my supervisor allows."
+        },
+        {
+          "id": "p08",
+          "reaction": "To me, Jenni sounds like one editor with writing tools that might help with my results section.",
+          "intent": "I would try it this week if I can keep it to bounded editing and paper-reading support.",
+          "obstacle": "I might not have time between meetings, and I need to check each claim against my measurements myself."
+        },
+        {
+          "id": "p09",
+          "reaction": "To me, this sounds like a writing tool I could try while revising my chapter.",
+          "intent": "I’m unsure whether I’d try it this week because I only use AI with public sources or non-sensitive excerpts.",
+          "obstacle": "I need to keep private data out of AI tools."
+        },
+        {
+          "id": "p10",
+          "reaction": "I take this as a general invitation to try Jenni’s writing tools in one editor.",
+          "intent": "I’m unsure whether I’d try it this week because I’m not using AI on my chapter yet.",
+          "obstacle": "I need my supervisor to clarify what AI use is allowed before I use it on the chapter."
+        },
+        {
+          "id": "p11",
+          "reaction": "To me, Jenni sounds like one editor with writing tools that could help with my chapter and manuscript outline.",
+          "intent": "I’m unsure whether I’d try it this week because my writing time is limited to a weekend block and one weekday morning.",
+          "obstacle": "I might hold back because I would need to check that any summaries or edits fit my bounded AI use and verify sources myself."
+        },
+        {
+          "id": "p12",
+          "reaction": "To me, Jenni sounds like a place to try writing tools while I work on my chapter.",
+          "intent": "I might try it this week, but only with public sources or non-sensitive excerpts.",
+          "obstacle": "I may hold back because I won’t share private research data."
+        },
+        {
+          "id": "p13",
+          "reaction": "I see Jenni as a writing tool I could try while drafting my chapter.",
+          "intent": "I’m unsure whether I’d try it this week.",
+          "obstacle": "I have only one evening to write, and I limit AI use to public sources or non-sensitive excerpts."
+        },
+        {
+          "id": "p14",
+          "reaction": "To me, this sounds like one editor with writing tools for my dissertation chapter.",
+          "intent": "I would not try it this week because I do not know what AI use my supervisor allows.",
+          "obstacle": "My supervisor has not clarified whether I can use AI for this chapter."
+        },
+        {
+          "id": "p15",
+          "reaction": "To me, Jenni sounds like one editor with writing tools that could help with my chapter revision.",
+          "intent": "I might try it this week if a short session before my commute is enough to see whether it helps.",
+          "obstacle": "I may not have enough time in a short session to judge whether it helps with the feedback I’m addressing."
+        },
+        {
+          "id": "p16",
+          "reaction": "To me, Jenni sounds like a place to try writing tools while revising my chapter.",
+          "intent": "I’m unsure whether I’d try it this week because I only have two hours to revise from my adviser’s feedback.",
+          "obstacle": "I might stop if using it means sharing private interview material."
+        },
+        {
+          "id": "p17",
+          "reaction": "This sounds like a writing tool that could help with my chapter, but I’m unsure whether I can use AI for it.",
+          "intent": "I wouldn’t try it for my chapter this week because my supervisor hasn’t clarified what AI use is allowed.",
+          "obstacle": "I’m not using AI for this chapter until I know what use is allowed."
+        },
+        {
+          "id": "p18",
+          "reaction": "To me, Jenni sounds like one editor with writing tools that could help with my chapter.",
+          "intent": "I might try it this week, but I’m unsure whether I’ll use my one writing evening for it.",
+          "obstacle": "My only writing time is after my shift, and I’m already using adviser comments to revise the chapter."
+        },
+        {
+          "id": "p19",
+          "reaction": "To me, Jenni sounds like one editor with writing tools for my chapter work.",
+          "intent": "I’m unsure whether I’d try it this week because I don’t know what it can do for revising close readings.",
+          "obstacle": "I need to keep the poems’ interpretation and analysis my own."
+        },
+        {
+          "id": "p20",
+          "reaction": "To me, Jenni sounds like one editor with writing tools that might help with my chapter.",
+          "intent": "I’m unsure whether I’d try it this week because I’d need to keep my interview material private.",
+          "obstacle": "I might hold back if using it meant sharing private interview material."
+        },
+        {
+          "id": "p21",
+          "reaction": "To me, Jenni sounds like a place to bring writing tools together, but I need to interpret the labels and connect them to my argument myself.",
+          "intent": "I would not try it for this chapter this week because I’m declining AI help until my supervisor clarifies what’s allowed.",
+          "obstacle": "I’d be stopped by my supervisor’s unclear guidance on AI use."
+        },
+        {
+          "id": "p22",
+          "reaction": "I take this as an invitation to try Jenni while revising my chapter.",
+          "intent": "I’m unsure whether I’d try it this week because I already have a way to compare scores and track annotations.",
+          "obstacle": "I may hold back if its suggestions do not help clarify my argument."
+        },
+        {
+          "id": "p23",
+          "reaction": "I take this as an invitation to try Jenni while working on my chapter.",
+          "intent": "I would try it this week with public sources or a non-sensitive excerpt.",
+          "obstacle": "I might hold back if using it means sharing private archival material."
+        },
+        {
+          "id": "p24",
+          "reaction": "To me, Jenni sounds like one editor with writing tools, but the pitch doesn’t tell me how it fits my work across two languages.",
+          "intent": "I wouldn’t try it this week because I avoid AI on my dissertation until my supervisor clarifies what’s allowed.",
+          "obstacle": "I’m unsure what AI use my supervisor permits."
+        }
+      ]
+    }
+  ]
+}
