@@ -25,22 +25,22 @@ Replay the repeat with `responses-repeat.json`, `similarities-repeat.json` and `
 
 ## Example results
 
-Test **“Read your chapter in six lines”** first against the citation video. It made both MiniLM top threes and gives the ad a clear before-and-after edit. Keep the terminology and synthesis pitches on the shortlist. Their two-run means were within 0.006 points of one another on the 1–5 scale.
+I’d test **“Read your chapter in six lines”** against the citation video first. Both the outline and synthesis pitches made the top three in both runs. I chose the outline because the viewer can watch a student spot a misplaced definition and move it. The scores leave room for either idea to do better in a live ad.
 
-Two runs on December 3, 2026 covered eight candidates, a quick-citation benchmark and a weak generic pitch for an academic writing assistant. Each MiniLM score is the mean for 24 synthetic replies to one pitch, using six calibrated sets of trial-intent anchors. Both runs used the same 24 fictional profiles.
+The table shows the first MiniLM run on December 3, 2026. Each score is the mean across 24 fictional PhD profiles on a 1–5 scale. Repeating the exercise with the same profiles changed which pitch came first. [Compare both runs and the benchmarks](round2/calibrated/README.md#replay-of-both-original-runs)
 
-| Pitch | MiniLM run 1 | MiniLM run 2 | Two-run mean |
-|---|---:|---:|---:|
-| Would you use that word in your defense? | 3.377 | 3.272 | 3.324 |
-| Read your chapter in six lines | 3.356 | 3.291 | 3.323 |
-| Four authors. What’s your point? | 3.317 | 3.320 | 3.318 |
-| Before you save another paper, name the gap | 3.307 | 3.248 | 3.278 |
-| Where did you fix it? | 3.270 | 3.262 | 3.266 |
-| The paper you remember but can’t name | 3.282 | 3.241 | 3.262 |
-| Which result is the paper about? | 3.175 | 3.244 | 3.209 |
-| Your discussion is repeating your results | 3.123 | 3.295 | 3.209 |
-| Citations in seconds (benchmark) | 3.275 | 3.376 | 3.326 |
-| A better way to write (weak control) | 3.139 | 3.259 | 3.199 |
+| Pitch | First-run mean (1–5) |
+|---|---:|
+| Would you use that word in your defense? | 3.377 |
+| Read your chapter in six lines | 3.356 |
+| Four authors. What’s your point? | 3.317 |
+| Before you save another paper, name the gap | 3.307 |
+| The paper you remember but can’t name | 3.282 |
+| Where did you fix it? | 3.270 |
+| Which result is the paper about? | 3.175 |
+| Your discussion is repeating your results | 3.123 |
+| Citations in seconds (benchmark) | 3.275 |
+| A better way to write (weak control) | 3.139 |
 
 Calibration improved the ordering of clear yes and unsure replies from 44% to 86% of 308 pairs on the held-out set. Amazon Titan was close on that check and separated refusals from hesitation less reliably. With Titan, “Where did you fix it?” made both top threes. Use the panel to choose what to test and use the live ads to measure response. [Calibration and both replays](round2/calibrated/README.md) · [Method and scoring errors](METHOD.md#what-the-checks-caught)
 
